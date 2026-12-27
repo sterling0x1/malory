@@ -5,23 +5,21 @@ Decky Loader. Built on [Kayon's Reroll](https://github.com/kayon/decky-reroll)
 and its [memscan](https://github.com/kayon/memscan) engine, with substantial
 independent extensions. Malory installs as a **separate** Decky plugin.
 
-**Current branch: v0.9.6 full source prerelease · No Unity**
+**[Download Malory v0.9.6](https://github.com/sterling0x1/malory/releases/tag/v0.9.6)** · Experimental prerelease
 
-Repository: [sterling0x1/malory](https://github.com/sterling0x1/malory).
+Malory is a functional plugin developed through months of hands-on testing and
+iteration by its maintainer. This is the full implementation source tree, not
+the UI-only preview. The release includes a downloadable Decky test installer;
+this Git source checkout itself is not an installer.
 
-This branch contains the complete prior Malory non-Unity frontend and backend
-**source**, not the UI-only browser preview. The optional Unity companion and
-managed-assembly window were removed. All other backend implementation source
-is retained. The prior private 0.9.6 package is separate.
-
-This is an experimental, controller-first Decky project intended for
-authorized offline single-player development and diagnostics. It does not
-provide a prebuilt installer on this branch, no console/PS5 implementation
-is included, and Steam Deck hardware validation is outstanding. Some features
-require root privileges and can pause or change a selected process. Do not
-attach to unauthorized processes, online/anti-cheat-protected games, or
-systems you do not own or have permission to modify. Back up settings and saves
-before private testing.
+This controller-first project is intended for authorized offline single-player
+development and diagnostics. Complete independent testing of this exact package
+on physical Steam Deck hardware remains outstanding, and some emulator-specific
+features are experimental. The separate console/PS5 implementation is not
+included. Some features require root privileges and can pause or change a
+selected process. Do not attach to unauthorized processes, online/anti-cheat-
+protected games, or systems you do not own or have permission to modify. Back
+up settings and saves before testing.
 
 For prerequisites, pinned build inputs, the deliberate omission of generated
 binaries, and how to build a matching local development package, see
@@ -82,6 +80,31 @@ needs a snapshot. If native Auto exceeds the 4 GiB scan limit, try a fixed
 width on PC or Proton. The shadPS4 route always uses Malory's scanner.
 
 See the [release notes](CHANGELOG.md) and [release validation](RELEASE-VALIDATION.md).
+
+## Platforms and emulators
+
+| Target | System |
+| --- | --- |
+| Native Linux / Proton | PC |
+| mGBA, VBA-M | Game Boy Advance |
+| melonDS | Nintendo DS |
+| Azahar | Nintendo 3DS |
+| Eden | Nintendo Switch |
+| Mesen | NES (preview) |
+| RMG | Nintendo 64 |
+| Dolphin | GameCube / Wii |
+| Cemu | Wii U |
+| DuckStation | PlayStation |
+| PCSX2 | PlayStation 2 |
+| RPCS3 | PlayStation 3 |
+| shadPS4 | PlayStation 4 (scanner route) |
+| PPSSPP | PSP |
+| xemu | Original Xbox |
+| RetroArch | Multiple classic console cores |
+
+Capabilities differ by target; several adapters and advanced debugger paths are
+still experimental. See the platform-specific limitations below and the
+[release notes](https://github.com/sterling0x1/malory/releases/tag/v0.9.6).
 
 ## Features
 
@@ -191,15 +214,18 @@ game and PID; press A on it to change process.
 
 ## Installation status
 
-This prerelease is supplied as **source**, not an installable Decky ZIP.
-Build and validate locally using [BUILD-SOURCE.md](BUILD-SOURCE.md). The
-packager deliberately refuses incomplete source checkouts and any public-named
-unreviewed artifact. Keep an old installer and settings backup for rollback.
-The optional Unity feature is absent; no existing game-folder mod or loader
-is automatically removed.
+1. Download the [experimental Decky ZIP](https://github.com/sterling0x1/malory/releases/download/v0.9.6/Malory-Decky-v0.9.6-EXPERIMENTAL.zip) from the release page.
+2. In Decky Loader, enable Developer Mode, then choose **Install Plugin from ZIP**.
+3. Select the downloaded ZIP and keep a backup of your previous working installer and settings.
 
-Actual Steam Deck behavior may differ from synthetic tests. No physical
-device compatibility or performance claim is made by this prerelease.
+Do not install GitHub's generated source archive directly. To build locally,
+see [BUILD-SOURCE.md](BUILD-SOURCE.md). The packager deliberately refuses
+incomplete source checkouts and any public-named unreviewed artifact. The
+release asset retains the previous experimental test installer bytes unchanged.
+
+Actual Steam Deck behavior may differ from synthetic tests. The maintainer has
+used earlier builds over months, but complete independent physical device
+validation of this exact package, and every adapter, is outstanding.
 
 ## Development and validation
 
