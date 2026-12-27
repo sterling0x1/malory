@@ -1,0 +1,5 @@
+# Scope: version 0.9.6 UI source preview
+
+Included: browser-buildable Malory frontend under `ui/src`, branding and controller-style visual components, mock renderer, source build instructions, pinned npm dependencies and relevant frontend attributions. Some UI controls describe capabilities of the **full** plugin, but the preview cannot perform game operations. Fixtures are simulated and a count or address in the preview is not a measurement from your device.
+
+Not included: the Decky plugin manifest/entry point, privileged backend, native memory scanner, live debugger or patching/injection services, protected-value handling, native or emulator helpers, Unity companion, executable installers, generated frontend bundle, private release archives or internal notes, game ROMs, game saves, actual game data, mobile/console credentials, PS5 support or experimental PS5 files. This is not a complete reproduction of the private alpha.99 package; do not publish it as a binary/stable release or claim physical hardware validation.

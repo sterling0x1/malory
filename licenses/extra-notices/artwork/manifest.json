@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "name": "LICENSE",
+      "commit": "afecf2af5d897b763e5e8e28d46aad2f710ccad6",
+      "file": "artwork/FortAwesome-Font-Awesome/LICENSE.txt",
+      "upstream": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/afecf2af5d897b763e5e8e28d46aad2f710ccad6/LICENSE.txt",
+      "sha256": "e779748dfe75e84f974df3c7bc07f842011a100159158b0f1f49b2f2a5a515cb",
+      "has_exact_svg_geometry_match_in_vendor_javascript": null
+    },
+    {
+      "name": "FaCaretDown",
+      "commit": "afecf2af5d897b763e5e8e28d46aad2f710ccad6",
+      "file": "artwork/FortAwesome-Font-Awesome/FaCaretDown.svg",
+      "upstream": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/afecf2af5d897b763e5e8e28d46aad2f710ccad6/svgs/solid/caret-down.svg",
+      "sha256": "8a190dd4f2bec875c927e3fbc8a1dfab364e3978389878802c320f1ba24dc73d",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    },
+    {
+      "name": "FaCaretUp",
+      "commit": "afecf2af5d897b763e5e8e28d46aad2f710ccad6",
+      "file": "artwork/FortAwesome-Font-Awesome/FaCaretUp.svg",
+      "upstream": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/afecf2af5d897b763e5e8e28d46aad2f710ccad6/svgs/solid/caret-up.svg",
+      "sha256": "f192292e4f3d0c6311bfc27a8a472d0faba0cf447e9d374b83a449962326aa4f",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    },
+    {
+      "name": "FaCog",
+      "commit": "afecf2af5d897b763e5e8e28d46aad2f710ccad6",
+      "file": "artwork/FortAwesome-Font-Awesome/FaCog.svg",
+      "upstream": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/afecf2af5d897b763e5e8e28d46aad2f710ccad6/svgs/solid/cog.svg",
+      "sha256": "914c33e44e385d329254ac71c23d56d45fd2ff32da908e86b63fdb9abc446506",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    }
+  ],
+  [
+    {
+      "name": "LICENSE",
+      "commit": "c1c01303b97f81bce88374220e08c3d80c9f241a",
+      "file": "artwork/Remix-Design-RemixIcon/LICENSE.txt",
+      "upstream": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/c1c01303b97f81bce88374220e08c3d80c9f241a/License",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "has_exact_svg_geometry_match_in_vendor_javascript": null
+    },
+    {
+      "name": "RiArrowDropLeftLine",
+      "commit": "c1c01303b97f81bce88374220e08c3d80c9f241a",
+      "file": "artwork/Remix-Design-RemixIcon/RiArrowDropLeftLine.svg",
+      "upstream": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/c1c01303b97f81bce88374220e08c3d80c9f241a/icons/Arrows/arrow-drop-left-line.svg",
+      "sha256": "67d7ae5040d70cb62b49d1abf16e9c52d8bd22c9359f166daf96d53d88cdaa91",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    },
+    {
+      "name": "RiArrowDropRightLine",
+      "commit": "c1c01303b97f81bce88374220e08c3d80c9f241a",
+      "file": "artwork/Remix-Design-RemixIcon/RiArrowDropRightLine.svg",
+      "upstream": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/c1c01303b97f81bce88374220e08c3d80c9f241a/icons/Arrows/arrow-drop-right-line.svg",
+      "sha256": "b0493f185dcaad1c529b92d21ef13c4082c4509077791485db140fb866730ae3",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    },
+    {
+      "name": "RiDiceFill",
+      "commit": "c1c01303b97f81bce88374220e08c3d80c9f241a",
+      "file": "artwork/Remix-Design-RemixIcon/RiDiceFill.svg",
+      "upstream": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/c1c01303b97f81bce88374220e08c3d80c9f241a/icons/Others/dice-fill.svg",
+      "sha256": "34a1306f8552b0220a668ab7a6cd78a01f4bc6764fb97773c16d5c3420fc35bd",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    },
+    {
+      "name": "RiAlertFill",
+      "commit": "c1c01303b97f81bce88374220e08c3d80c9f241a",
+      "file": "artwork/Remix-Design-RemixIcon/RiAlertFill.svg",
+      "upstream": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/c1c01303b97f81bce88374220e08c3d80c9f241a/icons/System/alert-fill.svg",
+      "sha256": "e1753256e3ac7240cae525e6dcc47bc8b1a144d5a07e9e6feef5d1a3ee6a4c53",
+      "has_exact_svg_geometry_match_in_vendor_javascript": true
+    }
+  ]
+]
