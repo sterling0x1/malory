@@ -1,0 +1,62 @@
+[
+  {
+    "package": "@decky/api",
+    "version": "1.1.3",
+    "registry": "https://registry.npmjs.org/@decky%2fapi/1.1.3",
+    "integrity": "sha512-XsPCZxfxk5I1UtylIUN3qaWQI31siQbKfbLIskkI5innEatY1m4NQqBv/6hwPaO9mKMbdqYpnh5PSJDeMEOOBA==",
+    "license": "LGPL-2.1",
+    "notice_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "package": "@decky/ui",
+    "version": "4.11.1",
+    "registry": "https://registry.npmjs.org/@decky%2fui/4.11.1",
+    "integrity": "sha512-+x+rJB0MBQSQGp0UpsRJ4BOv7zlHzcBPT76enopjGf56H41beR8VZua9F4upLtDgPku4Zh8z3uB53nFlvTilXQ==",
+    "license": "LGPL-2.1",
+    "notice_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "package": "proxy-compare",
+    "version": "3.0.1",
+    "registry": "https://registry.npmjs.org/proxy-compare/3.0.1",
+    "integrity": "sha512-V9plBAt3qjMlS1+nC8771KNf6oJ12gExvaxnNzN/9yVRLdTv/lc+oJlnSzrdYDAvBfTStPCoiaCOTmTs0adv7Q==",
+    "license": "MIT",
+    "notice_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "package": "qrcode.react",
+    "version": "4.2.0",
+    "registry": "https://registry.npmjs.org/qrcode.react/4.2.0",
+    "integrity": "sha512-QpgqWi8rD9DsS9EP3z7BT+5lY5SFhsqGjpgW5DY/i3mK4M9DTBNz3ErMi8BWYEfI3L0d8GIbGmcdFAS1uIRGjA==",
+    "license": "ISC",
+    "notice_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "package": "react-icons",
+    "version": "5.5.0",
+    "registry": "https://registry.npmjs.org/react-icons/5.5.0",
+    "integrity": "sha512-MEFcXdkP3dLo8uumGI5xN3lDFNsRtrjbOEKDLD7yv76v4wpnEq2Lt2qeHaQOr34I/wPN3s3+N08WkQ+CW37Xiw==",
+    "license": "MIT",
+    "notice_files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "package": "valtio",
+    "version": "2.2.0",
+    "registry": "https://registry.npmjs.org/valtio/2.2.0",
+    "integrity": "sha512-l/zzQahUIm+dfUUP9fIecNVEWJLea9shMC1Bb1aK+v4XNOEzoq796Qax+yzMemmqpltuxfH7kPJy62FVGJDEtw==",
+    "license": "MIT",
+    "notice_files": [
+      "LICENSE"
+    ]
+  }
+]

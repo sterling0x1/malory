@@ -1,0 +1,2572 @@
+{
+  "schema": 1,
+  "archives": {
+    "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip": "ef3bf7d36c49e6c16ac74806a00644875c390c63bc99fe70da415bbd6fe58911",
+    "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip": "79e4fdba6e1dffc1c4bfdeb849bfe062481717e70b19470915455abbe24040d5",
+    "Malory-source-v0.9.5-alpha.97.zip": "d3f5a6d7f50b20ecaedb47b8908c8009be5c17f99dd329d002faaadd6a9d634b"
+  },
+  "verified_binary_pairs": [
+    {
+      "alpha97_path": "Malory/bin/malory",
+      "common_sha256": "b0d9f318e9f15635d856b4557b17e12dc9eea80e7776a319436bf572e64fc141",
+      "paired_archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "paired_binary": "RerollPlus-Source/RerollPlus/bin/rerollplus",
+      "staged_source": "legacy-go/native/",
+      "status": "archive contains candidate source and byte-identical binary; original source-to-binary build not yet independently reproduced"
+    },
+    {
+      "alpha97_path": "Malory/bin/memscan.so",
+      "common_sha256": "2e523d14d0da3c8b1c81fe21e80a15b0ad93c26c732fee9f5740f3de8f22eb92",
+      "paired_archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "paired_binary": "RerollPlus-Source/RerollPlus/bin/memscan.so",
+      "staged_source": "legacy-go/memscan-source/",
+      "status": "archive contains candidate source and byte-identical binary; original source-to-binary build not yet independently reproduced"
+    },
+    {
+      "alpha97_path": "Malory/bin/mgba-fastscan",
+      "common_sha256": "965f0d51da02a7e15f91116e66d4005a5e40a50edb59901ac368702cf5fc9b05",
+      "paired_archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "paired_binary": "RerollPlus-Source/RerollPlus/bin/mgba-fastscan",
+      "staged_source": "legacy-go/mgba-fastscan/",
+      "status": "archive contains candidate source and byte-identical binary; original source-to-binary build not yet independently reproduced"
+    },
+    {
+      "alpha97_path": "Malory/bin/eden-fastscan",
+      "common_sha256": "485cc576e35668ea372d4817be21e5bd8a80ab814266e5560b987d6892992083",
+      "paired_archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "paired_binary": "RerollPlus/bin/eden-fastscan",
+      "staged_source": "legacy-eden/native/eden_fastscan.c",
+      "status": "archive contains candidate source and byte-identical binary; original source-to-binary build not yet independently reproduced"
+    },
+    {
+      "alpha97_path": "Malory/bin/eden-xor.so",
+      "common_sha256": "f5058ebf1bbea37a5c4a6fe949c6b1d31cb1d94b889a35409bf3138acded5cd3",
+      "paired_archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "paired_binary": "RerollPlus/bin/eden-xor.so",
+      "staged_source": "legacy-eden/native/eden_xor.c",
+      "status": "archive contains candidate source and byte-identical binary; original source-to-binary build not yet independently reproduced"
+    },
+    {
+      "alpha97_path": "Malory/bin/eden-scan.so",
+      "common_sha256": "366e21b32f8c0ed77670eba7dd3acbf7cb923d74ec2b7e0466d0504a323a545f",
+      "paired_archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "paired_binary": "RerollPlus/bin/eden-scan.so",
+      "staged_source": "legacy-eden/native/eden_scan.c",
+      "status": "archive contains candidate source and byte-identical binary; original source-to-binary build not yet independently reproduced"
+    }
+  ],
+  "files": [
+    {
+      "path": "legacy-go/native/main.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/main.go",
+      "sha256": "24f056c4d1f5c72982babe63ee448dc0b45d9b144b2edb5f6a3f71035c13903f"
+    },
+    {
+      "path": "legacy-go/native/x86asm/LICENSE",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/LICENSE",
+      "sha256": "b73277f7730993ef8e7f80aed83e5309762fed4d77eced982abb2c00657c074d"
+    },
+    {
+      "path": "legacy-go/native/x86asm/tables.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/tables.go",
+      "sha256": "77daba99ce1c13daa2b200ab40b3e06d484cffc1a39ec5201fd1ec8a25426c4b"
+    },
+    {
+      "path": "legacy-go/native/x86asm/inst.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/inst.go",
+      "sha256": "3218e38720ea9d2d09749a462b36ac193766f53ce83cbfc43a06ff7d79e8f5ff"
+    },
+    {
+      "path": "legacy-go/native/x86asm/decode.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/decode.go",
+      "sha256": "3d41d1aecc8d7f982edffa2b2ae3020cb8d2c7708c6ea5343b0678245829b742"
+    },
+    {
+      "path": "legacy-go/native/x86asm/gnu.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/gnu.go",
+      "sha256": "09fbe3d654389cb2f0e2236497126d17091dcdf83159b2c4f05d3e2294b1aa89"
+    },
+    {
+      "path": "legacy-go/native/x86asm/intel.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/intel.go",
+      "sha256": "b9cc8fa9be3ccaf0a1080a5432b8620e627a65fa3286fc430a7f9d5881e17e91"
+    },
+    {
+      "path": "legacy-go/native/x86asm/plan9x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/x86asm/plan9x.go",
+      "sha256": "48628df7521bcd73c6ef4a0839745cc7fde509d98664a3976f4934cd3cbd7c40"
+    },
+    {
+      "path": "legacy-go/native/go.mod",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/go.mod",
+      "sha256": "a2dd89841e29ba47969748b89cb85687a230c66ba9fcde1fb443b7d0a35ffd1d"
+    },
+    {
+      "path": "legacy-go/native/engine/debugger_breakpoint_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/debugger_breakpoint_test.go",
+      "sha256": "0cf83b6c4e95d100ef02773fb19b69e9d9ec8ae4a52f0f1fbfb891df189bbd3d"
+    },
+    {
+      "path": "legacy-go/native/engine/instruction_edit_integration_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/instruction_edit_integration_test.go",
+      "sha256": "2a3632c0c0a54dae17200839d8d66198c437f512863748b378ae90317088d1c3"
+    },
+    {
+      "path": "legacy-go/native/engine/freeze_status_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/freeze_status_test.go",
+      "sha256": "5ba531ce26a9e48c27d2d0bee61539a48b7f1d097fac4cd882ccc4d428249a7d"
+    },
+    {
+      "path": "legacy-go/native/engine/patchsnapshot_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/patchsnapshot_test.go",
+      "sha256": "3717e7f44e952592746e52137d06c4988baa6438285ec70294f65ebb4d5d7316"
+    },
+    {
+      "path": "legacy-go/native/engine/watch_trace_offsets_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/watch_trace_offsets_test.go",
+      "sha256": "70ceb7929d778a861308e73d7026d315b477feb9d8305a1bbfcf021cb3c92b09"
+    },
+    {
+      "path": "legacy-go/native/engine/readmany.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/readmany.go",
+      "sha256": "7b48d59a2b0d7951599f58605c01678da6661d003ae84db1745ed35790718ce4"
+    },
+    {
+      "path": "legacy-go/native/engine/pause.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/pause.go",
+      "sha256": "5df1e7f63300bb8723b3661ff0f37f90d57935c25ef63f9c0a933f1411d438f5"
+    },
+    {
+      "path": "legacy-go/native/engine/disasm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/disasm.go",
+      "sha256": "4fda94032cd92776213e04ccbe465cc1149921a6ec9a611abe8d34f44a147532"
+    },
+    {
+      "path": "legacy-go/native/engine/pointerchains.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/pointerchains.go",
+      "sha256": "3238a7ee71e22c1751a24bfd3cc64e24a4634a75c582976824f1c97fde50f3d5"
+    },
+    {
+      "path": "legacy-go/native/engine/assemble.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/assemble.go",
+      "sha256": "cdca91a00d5ca2222dafb11a52554a106db9993f5bd8299c618a62f5ed16beb6"
+    },
+    {
+      "path": "legacy-go/native/engine/pointers.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/pointers.go",
+      "sha256": "4ce6da6431fe464579f03a3b012467b067828b2a375b3741e693b4b4bfd1e5c8"
+    },
+    {
+      "path": "legacy-go/native/engine/scan_integration_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/scan_integration_test.go",
+      "sha256": "a5f604f45af30e8da5d126b40818a1a65c86ff37b3cafcaeca7f46e563c7ba25"
+    },
+    {
+      "path": "legacy-go/native/engine/cheats.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/cheats.go",
+      "sha256": "75d800221dd596767784875e73f6c9f5a4f7c291457b67f5e32cdd965cdfb21d"
+    },
+    {
+      "path": "legacy-go/native/engine/watch_bounded_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/watch_bounded_test.go",
+      "sha256": "b745cf9e8fa66bf620eb30ed92336d598bb41264d8f04071ebbbfe902f452ff6"
+    },
+    {
+      "path": "legacy-go/native/engine/watch_many_threads_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/watch_many_threads_test.go",
+      "sha256": "9fb82a0322660465da533e8b5205dee1b7c135f7d96decdf34301feef19a7b52"
+    },
+    {
+      "path": "legacy-go/native/engine/assemble_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/assemble_test.go",
+      "sha256": "07938c389aca5c48d7ce1c5a4c77c49d0e89ff8b7547d205254f4efda3ff87fa"
+    },
+    {
+      "path": "legacy-go/native/engine/pointerchains_self_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/pointerchains_self_test.go",
+      "sha256": "1eda1dfd7df6c4269c491dd515147d48413bd7ea4da68483a49760315a2e3db3"
+    },
+    {
+      "path": "legacy-go/native/engine/debugger.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/debugger.go",
+      "sha256": "3a6ae289fb393a038e8bde9da9702e1d9f0d98a9826d5240b4f41a46ecf27f0f"
+    },
+    {
+      "path": "legacy-go/native/engine/scansnapshot_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/scansnapshot_test.go",
+      "sha256": "1138387b9605e6f1a7c4cfab3a8eb50931355ac9a9f0fc1c010221c2c4c52c33"
+    },
+    {
+      "path": "legacy-go/native/engine/scan.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/scan.go",
+      "sha256": "b3fd8f192f8932d077eea567797cff01daa43d8822d3bae4f19e78ef5a781e20"
+    },
+    {
+      "path": "legacy-go/native/engine/engine_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/engine_test.go",
+      "sha256": "3069d0d96bb0c04c6b37acb399a08f80b3f230061a9b23aefe220d48cd4b35da"
+    },
+    {
+      "path": "legacy-go/native/engine/codepatch.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/codepatch.go",
+      "sha256": "17978efdf5fe6df7b1339a8fe00d6ad7f13ab2f50eb9b0bb60535c07e0af40ec"
+    },
+    {
+      "path": "legacy-go/native/engine/watch_access_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/watch_access_test.go",
+      "sha256": "655f3bd04f379c4d4bce026608800fbbff137362386f5f5b9daa9a11c1e6c472"
+    },
+    {
+      "path": "legacy-go/native/engine/ct_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/ct_test.go",
+      "sha256": "4207583c54492a5637226ecaaf4841c3198345ab6066b6ae0c3b853d5621da88"
+    },
+    {
+      "path": "legacy-go/native/engine/scansnapshot.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/scansnapshot.go",
+      "sha256": "dece74666c0a45eee5bf84e7132eb34c860c36683ded75619a2116e087a6671a"
+    },
+    {
+      "path": "legacy-go/native/engine/processselect.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/processselect.go",
+      "sha256": "e9e15a66f445dad2225a2146daa37e08e1247aac3136a4fcbca93da6001ab4c3"
+    },
+    {
+      "path": "legacy-go/native/engine/debugger_integration_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/debugger_integration_test.go",
+      "sha256": "d2c54b295e4c57c736f3ead68d8848d31f361f992e8a19661fd05456e2ed16e1"
+    },
+    {
+      "path": "legacy-go/native/engine/pointerscan.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/pointerscan.go",
+      "sha256": "0990ea1a6461f878c18ca119ecc61f53768619c9a0f72bef4880c6f10aa4fe11"
+    },
+    {
+      "path": "legacy-go/native/engine/patch.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/patch.go",
+      "sha256": "982a24c98fae74b1f955fe7e113f47f4934f6982c1f5c08dda3487f4fa2251be"
+    },
+    {
+      "path": "legacy-go/native/engine/processselect_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/processselect_test.go",
+      "sha256": "72e3056c4a61e9b6d1d43b0f7a6da8492cd936b42db6aab858de6b71eda0f145"
+    },
+    {
+      "path": "legacy-go/native/engine/watch_safety_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/watch_safety_test.go",
+      "sha256": "df4c119d8b0d43b5d5585d43033c5ccae059c3fb164f290dba382e2761c7ef5b"
+    },
+    {
+      "path": "legacy-go/native/engine/ct.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/ct.go",
+      "sha256": "089d6bfc1775c9b6b8a65e09830fa90e24b02e868a15e7ab04c230b3c1dcff2e"
+    },
+    {
+      "path": "legacy-go/native/engine/memory.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/memory.go",
+      "sha256": "280887a7f38d555979e005a1c915671480587c22d04a8a5620464a354d84a8c0"
+    },
+    {
+      "path": "legacy-go/native/engine/patchsnapshot.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/engine/patchsnapshot.go",
+      "sha256": "31be28b5b6b2ea87fe22f22497ef31a158aed2707835a8e24ca8e2a89217380d"
+    },
+    {
+      "path": "legacy-go/native/server_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/server_test.go",
+      "sha256": "e65b4f47315e9dfb54ee1f5877d9acce05dc3caa88ab045872b70e0ae2e9ef29"
+    },
+    {
+      "path": "legacy-go/native/server_debug_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/server_debug_test.go",
+      "sha256": "8f5dea62df1ae2212ddfd62bd4cff42c7575880257f98779c46527a90c5787ad"
+    },
+    {
+      "path": "legacy-go/native/server_scan_live_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/native/server_scan_live_test.go",
+      "sha256": "133d123fd7e0055d4642b9ac0a87ea9b6feae81f8aec57e61b057684fbf26f84"
+    },
+    {
+      "path": "legacy-go/mgba-fastscan/main.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/mgba-fastscan/main.go",
+      "sha256": "ae68ecec333d65f2d685d1b7335d9004c58259fd06499eb7a22867bfbd807efe"
+    },
+    {
+      "path": "legacy-go/mgba-fastscan/go.mod",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/mgba-fastscan/go.mod",
+      "sha256": "360ab328c122babcd235e3b4891ae598d0d039e56ee312e44a2818a60e02bd4f"
+    },
+    {
+      "path": "legacy-go/mgba-fastscan/main_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/mgba-fastscan/main_test.go",
+      "sha256": "b6785b986adb39a56bb2cb788d2f28c477ec50a52de59c15f89bf2bd18522df1"
+    },
+    {
+      "path": "legacy-go/memscan-source/fuzzy_integration_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/fuzzy_integration_test.go",
+      "sha256": "5b0ec781b3b6659cd4208e3c912ff8cc4e86ebd5b740ff8a342c0c307899b0e7"
+    },
+    {
+      "path": "legacy-go/memscan-source/README.md",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/README.md",
+      "sha256": "723addf450173dc8502e81505bfc5475e776357840a27f3bdd4413ea16d1aaa0"
+    },
+    {
+      "path": "legacy-go/memscan-source/memscan_next_scan.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/memscan_next_scan.go",
+      "sha256": "2f4807184c68a5e0b2f3b50f6544da3bf7858cb2ae6b6ab498d9e3ced73878d9"
+    },
+    {
+      "path": "legacy-go/memscan-source/LICENSE",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "legacy-go/memscan-source/go.sum",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/go.sum",
+      "sha256": "ab47388694b2739c4c19f5d2d26886f01cdc0bb86536228b037bb8c9e847ff24"
+    },
+    {
+      "path": "legacy-go/memscan-source/memscan_fuzzy.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/memscan_fuzzy.go",
+      "sha256": "b795b01e75fabfed44ac1c2a0b4c3cf6649101796cb962f0b4c1e0eacc4bbd51"
+    },
+    {
+      "path": "legacy-go/memscan-source/go.mod",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/go.mod",
+      "sha256": "d86c940b554654c259865c4d2ff4d5c95edcf3435a5aaed2889f6979c666a7ec"
+    },
+    {
+      "path": "legacy-go/memscan-source/utils/utils.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/utils/utils.go",
+      "sha256": "82cd7c23da7b03aa77c0e4d9c660c8def62a2aee0c77c0646fd1b764f888d3cc"
+    },
+    {
+      "path": "legacy-go/memscan-source/maps.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/maps.go",
+      "sha256": "8bd3402447bf2e5fe56dca3d57b00190fa493b2fedf2d5c72149278865a698b8"
+    },
+    {
+      "path": "legacy-go/memscan-source/region.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/region.go",
+      "sha256": "3cb59c9ad8af30901f0f700d898da4dd75eea0e60403a2c382b161749633562c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/LICENSE",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/LICENSE",
+      "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_riscv64.go",
+      "sha256": "07d914525c484b31d8e8766c2f5f899c29aac1830a4232a32d2834d863848c5f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_386.go",
+      "sha256": "3633274e0b4ce8b1c8a2d0a13377b302afe093c027338d776e9ce905fc5fc566"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_ppc64.go",
+      "sha256": "1e0fc93d42194338d2e4e6134d579435e8b0cb54d762a58e83f6810dd4c34cb6"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_riscv64.go",
+      "sha256": "e7dc9f3757d7e3e0dc2f72cfad57e3bb14e2affe2f7a7d7a011c08a6d3026c40"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_openbsd_mips64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_openbsd_mips64.s",
+      "sha256": "aebaf02e3dbc94f7969f085ce1708a33c653d1134929931b3db743ee324ab034"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/mremap.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/mremap.go",
+      "sha256": "c4f762c0f38d6a9f08c9b754b207a1ba64dd29d03692245171f8a344aac6935a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/gccgo_c.c",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/gccgo_c.c",
+      "sha256": "3bea4e48ed46901e180e143da42b8380392f50f5ac428022a64bc31899ec1a81"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_linux.go",
+      "sha256": "eec381cf025f58965728544dae5df9394d6bebc7e68572e429814c87ee6dd284"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_mips64.go",
+      "sha256": "7c630ca5f1a98246d4f9a47d2e79e795e4734fcf557a8a4ce0219e7b2dadfc3c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/README.md",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/README.md",
+      "sha256": "3e6d95e226a37c32dc7df8ef757f077f1a7ea16cf3c364221f1a43568337172b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_riscv64.go",
+      "sha256": "626ead4da6e68f8ac5c5b20b2d01d171d6369e8a8291ef8b030bbe9d27e2df45"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_386.go",
+      "sha256": "007480fe44b8d12f4048903351e35d4d6a3eab0889aac620dcd33cfde0b36faa"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_unix_other.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_unix_other.go",
+      "sha256": "73f23d4f0c002e24160530515a45f46bb6fbe8728cc79b135a8c6956d5c8458c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+      "sha256": "0c327ad9b9845e19b1e097dfb7b569bc9793b670874e24be4a87ac9bd4647557"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mipsle.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mipsle.go",
+      "sha256": "d5e7cb5a3952a00fbce256281b25c97802694ad40fd0c58601d301c45aba802a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_386.go",
+      "sha256": "5ebff619b691fdf91ac27519af156c4864d5bb780da5febc38a9b7bc101e86c3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_arm.go",
+      "sha256": "5edd4c82393fe72852bea2c8feeedbd9c612a5df22f829525aae43f5a8e8bb1c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/unveil_openbsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/unveil_openbsd.go",
+      "sha256": "b195b18022ffb7f5120c89b2e874ebaae9425ee73bd15e5d6e172cd4daaaf086"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_arm.go",
+      "sha256": "4bc2f501601b9afe42ec05caf640af236e85512d60957178b2529f03529f9d00"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_dragonfly_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_dragonfly_amd64.go",
+      "sha256": "72a8b1f6889157965cd4d35d4b2053dff3ca194c1b54184b13fd7e4358ddd92a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_darwin_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_darwin_arm64.go",
+      "sha256": "3153f86ca570545e32a352b93289a5e5353cb32902c8ba0e8135d2dc26a10312"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_386.go",
+      "sha256": "d3172691c063016fb6c22284085f61e59cb44bd9f705a6c8ad610f960db7215b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_loong64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_loong64.go",
+      "sha256": "cd4467cbe2b0b9b117ca6e1e4b2d871bc592c579d2a547df60446f2d7fe76c45"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_arm64.go",
+      "sha256": "51a8535b3d6d1688c278cd04057c672af6bec3ce4ba267626e45be4095fbc555"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_riscv64.go",
+      "sha256": "b37288a7b7d1c3e8d947af473c1d438bba8c33af933524d82116261b5d1cda1f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_sparc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_sparc64.go",
+      "sha256": "0b3ec8e477c2f7944cbf8803379902e38e8cd4827f4f37bbad821be5d456fbaa"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_arm64.go",
+      "sha256": "bc9b53c4a014787ef672ff936f22081414c0d5fc17ab047bfbd0958882577b30"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_unix_gc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_unix_gc.go",
+      "sha256": "8b7592bca0fff629f9bb6f2c78c4ec8810f989e04b29d76ebd1ff81efd34db5b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_arm64.go",
+      "sha256": "f899973d6beaef91ebf443c48825b44ad013816ff61d521f1efb79f73fbfb60d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_arm64.go",
+      "sha256": "1a9e0f84ebaeb44d6b85c0c04bbfdb984211e55dd0edd330e4bc5968d278887b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_386.go",
+      "sha256": "14029cc86620b576fa25d86df35615275d5d6822e43e32fd709522856e92a105"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_solaris_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_solaris_amd64.go",
+      "sha256": "e9d156d6665945ff7f5fe2b6602d31923664e260ef7b8e8cf2063ab6d2ecf8a7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_zos_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_zos_s390x.go",
+      "sha256": "93d25ec76a58b9b8b1dce3e0ad7e8d93fb1d55fe07fd7a667849c335730b90dc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_mips64.go",
+      "sha256": "bc6f44bc01d924993cca7bacf74486598b71c2aa3a6b82357c51ecb36b2a569d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux.go",
+      "sha256": "22f4a488088931fe9dc223d5b8c430b137a792ccdb3bd3f110d3c85d0e126647"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_ppc64x.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_ppc64x.s",
+      "sha256": "5a83d8878d016ac6dbc7f528669e9568697960f89ee89e62828f7c6274ed36cf"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_386.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_386.s",
+      "sha256": "ca68e168d9b4450505d4b561bc1086ba2c41b5652108d86b968e24028f2000de"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_386.go",
+      "sha256": "fe83841f74f78d5a4dfa0f27d7ec176309b0f35cce550d5c437031281a9c698d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/bpxsvc_zos.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/bpxsvc_zos.s",
+      "sha256": "b2b78b72b16a5b0f3665a7fa5dcaa9d1c46be457f1aac8939e36b9290878c1a4"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_amd64.go",
+      "sha256": "5c6bff56e2f9a687032fb6d7d343a8dbcc416de05226a5ed25889cfa4599504c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_riscv64.go",
+      "sha256": "741aa1edfbab398bb993265f132237d62da031a43ccd857f7eda6043262790c1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_freebsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_freebsd.go",
+      "sha256": "c246eb43233fd2e714c85e84407a084da2823d5a64e61313fd393d34589ef0f3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_ppc64.go",
+      "sha256": "fdf391c2a1a82633eca0e81257b88538e1650e3512ce758979771348e8aea155"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_amd64.go",
+      "sha256": "8153c5fbf8dcc2af5aba6a08a072a3fbcef6eb712f63ce5dbba679b47bd21c95"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/constants.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/constants.go",
+      "sha256": "f3405abc7484992964143eac589b951132d8e3a90f8359fc1a6e9ddcc201aa8a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc64_gc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc64_gc.go",
+      "sha256": "5a806c7a1368edba0adb4f7c029c8b4e1c7f4ce3e2053608f8546bb358fd8282"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_amd64.go",
+      "sha256": "091c5337f22379bdf944f9bf6b639f2b20b0781c465879f6aff2965f8928b700"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_solaris_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_solaris_amd64.go",
+      "sha256": "6bd52aae75b37d228dda7e633a0b96c598e944ed9ccf436045becf3b78a26dde"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_amd64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_amd64.s",
+      "sha256": "14c826e5d2db337e49c32e0b5a66317b58da198874a0eb950c33aac571e9573c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ptrace_darwin.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ptrace_darwin.go",
+      "sha256": "61eab9ab1e3d5d24b8e3545352e97afa0f76a77a578f75fb078026617444052c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux.go",
+      "sha256": "c5c1b5bc806006b07dd740c59c9fc0eb9ce4d361e47699a39a7305474b5a3a2e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_mips64.go",
+      "sha256": "0f23078edcb76a7ea146dc4a733dab86a26faa972e62c581e11287b19fee6ab7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_unix.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_unix.go",
+      "sha256": "39c487b278162bf06ec57715e0859a9853902acbbc884c02f5a0cb70846955ad"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_amd64.go",
+      "sha256": "ac896c1e7c7714ba8ab2087bc827a601a6c8a92dd0420c9c56744d2ab88bff4d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_386.go",
+      "sha256": "9d0aaf469d2f9e5165c8c39ba7cf5c3c9fef0414c8041e0c6ba4dd47ced819fd"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_sparc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_sparc64.go",
+      "sha256": "8545b9dc69387a517bb6239d53820663fd31cce559aa03cfac0ea805cafd64a2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm.s",
+      "sha256": "53c7335b9b6469141c4bf3280e6bc8088d9715d5b13f0d5cc3d4b9ebcf67e226"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/cap_freebsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/cap_freebsd.go",
+      "sha256": "ee66b772df1a3a4502973ca9512dede096a91289330c377d562ebce014b1b2aa"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_386.go",
+      "sha256": "37f6a41a316e9c47fb26b3c061595b00e84b30a400d7c8f5f2f7963688b08781"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_mips64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_mips64.s",
+      "sha256": "0c3088fab2f5c8bc92288a75e0e3e290287df039f4a709ee87201133c62e31c1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mipsle.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mipsle.go",
+      "sha256": "93839c371461c65ccf18827098fa759d7256c80b2690adcdcabb277c04c009dc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mips.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mips.go",
+      "sha256": "071920b97104c1a790f4417210c61a3bd3b089cd904c902d91cce271650a3e1f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/gccgo_linux_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/gccgo_linux_amd64.go",
+      "sha256": "f958825fc376f98f51562efa821ef42d35abd47d05a99a12c59a0b5756bc1ce6"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_amd64.go",
+      "sha256": "f2cf398c41711963500d9f40e3d9eec5ac5f7873ac0a6a8a347acfcf5694bdee"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_aix.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_aix.go",
+      "sha256": "e0eb80bf5d4fef30966c73521a39d5504d80adc7788990d0c9e74e197efcf99b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_ppc.go",
+      "sha256": "88f836e045a6f487cd1b60dd375e3c6bd918bae240652f5684a52b8ac1d1477a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall.go",
+      "sha256": "41abaa37d079eee890fb7803dde876a19ba3acdbadf41f269ae8ed0d73ca0e37"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm.go",
+      "sha256": "37e7c1d7412bc18ae8561c3f3ad0c352440e31895fce72d8c82753aafe22636e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_amd64.go",
+      "sha256": "b7dcf17be14bcb342222f5af8aa4645014673bfd972da0f597ef8a4dce3f4c20"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_amd64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_amd64.s",
+      "sha256": "1fecd01932d872c0d4ec06178a1860ae12bfab8490056dcf0a9d7a16cd455531"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_darwin_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_darwin_amd64.go",
+      "sha256": "dc9400c63804e1a58e4c22ab67d85537429c5c8f4ef26393c060152a8f79ab1f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_amd64.go",
+      "sha256": "347516a7d89bbb8981eee55d11108eb576abcd22214fdfc67fca3bcd894a74be"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_dragonfly_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_dragonfly_amd64.go",
+      "sha256": "f42b56162bdd809632c82f00b8827f3191b36dc2a0503cd5c24cc0287dd22d40"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_arm.go",
+      "sha256": "188f254fca558baf65e161c11875160d2d21da9d88bc48144241d0119365a2c8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_darwin_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_darwin_arm64.go",
+      "sha256": "03463d936e6f235b475c83d9e92b9f29ee9d5d42c4559580bcca92c0e488413e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/fdset.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/fdset.go",
+      "sha256": "730a0d9937b101605965406f3671cbf2b812210f5681b829ef80ba04e85675cb"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_aix_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_aix_ppc.go",
+      "sha256": "ca03c228be88ccd7f0611da395ad644ed6a3f9309d14c283f2b1ed4f401537b7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_riscv64.go",
+      "sha256": "d2cd42ee1d36628ed7624e85a3a150ba360143a50f0f49ca8513a9f5328fc3a9"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_arm64.go",
+      "sha256": "5bc1e5b29d17c5423726ee837eed7643dd309dfb3a72d45fee532465137e4f40"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_amd64.go",
+      "sha256": "9a94f9e11d51671ca24c0131bbecdd2f721eae0945e51c59617f77b2bd32262f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_arm64.go",
+      "sha256": "779583884bd496fcd157cb3d4cc5fa14ef1f079b168d0602d4a1483140657fae"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_s390x.go",
+      "sha256": "b5e3dfe1ad595a433e8556b10ad4678f4bbbe1b2a891e0b2a84a057cb5555904"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gccgo_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gccgo_arm.go",
+      "sha256": "1e235d97c691118af96a10ef1271e0eab2e77a8e70b329be2a798517825b6952"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_riscv64.go",
+      "sha256": "6d5edb901717e9316090f160657eed229dd5674e9ce619350dd97fee75c5fccb"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_loong64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_loong64.go",
+      "sha256": "9424fd15862ada70540d53a931b05690f773938ada9b98e2bde7120945bde76a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gc_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gc_arm.go",
+      "sha256": "91a8f7ff35117a087e3cf4a1ed21474d58294f36ba339ecc1fce4e0b955181f4"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ptrace_ios.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ptrace_ios.go",
+      "sha256": "3a02dde1da1081aee268293d7f8bc6742e5dbeb4cf77fa44bdab52c0217c47ff"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_riscv64.go",
+      "sha256": "2c43a8d6fe002ba6b2070e267ab7f27aad958a4565481d6955466c63c5eef0e2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_arm.go",
+      "sha256": "70d3d252dc6bbfde7871192caa80963b8f1f934d4332c903a74426c8c71cfaaa"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_ppc64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_ppc64le.go",
+      "sha256": "c30be495ffe50ccc73d0d441bd47341db237d0bf18945358efdc1af031e7ea0e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_aix_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_aix_ppc.go",
+      "sha256": "4bb1d071cf56d0f31a9018d9dfbe96d268a8da5f5b00a227cdbb688c21717a80"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_arm64.go",
+      "sha256": "98bcd5efc831b3ea2a9018e74ba73a5c91bf70c99dcc6535d488384b6e5631ce"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_aix_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_aix_ppc64.go",
+      "sha256": "81723afa671a0adece188f2d1d791f1147d3e0b7d8b15f294a2d88d25032ee32"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd.go",
+      "sha256": "f7bc86b8a1d4b9fe4ca3cca33150e5e6490592849306fceb7dcc549e8b613b27"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_arm64.go",
+      "sha256": "1cfd33d63b136a00da86ea1b4bf3d46ca0f1e6f6eb4a71c03075a51fcfb2998b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_riscv64.go",
+      "sha256": "1676b925d522477e4e7fd676824bda93fb59b6137dfe664e5e0b2185562e1c50"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zptrace_x86_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zptrace_x86_linux.go",
+      "sha256": "dc4b1c692caaaab1e50e386776a08ce44e3a4d2def73513bb4fa8d04332ac631"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_amd64_gc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_amd64_gc.go",
+      "sha256": "6c5b86f3c4aa3dcf8619c5d444491414f72e014767e57fd9ad62f57653f4d837"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/affinity_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/affinity_linux.go",
+      "sha256": "fec0be0ae3217f48c812af387e8763f915ed129745f9d12711a95eeba505e1be"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_386.go",
+      "sha256": "2ad1792d561743e033461fdfe16e29756318baf5f4d0ffb76b04f8cca00ae8de"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gc.go",
+      "sha256": "41a54001d221205e9f1538066105b46c08cd329e85d4529426063961daa86235"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_ppc64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_ppc64le.go",
+      "sha256": "bd327a0933c23e74ee546fad510d02c13df0cdd339b7a21af1a394d25a841df9"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_arm.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_arm.s",
+      "sha256": "31b76d65dc3f98d14bd6d8952161476fe6d79bd7c630243e1974f54e7586e5da"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_amd64.go",
+      "sha256": "59c2cba459e6adcbc0633207918962e7b2cb9ab4b5e46601241a2fcf5030f748"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_arm.go",
+      "sha256": "7da6f90827bfe30eebca2c6842057d77ebe4bcb5b1a1b1a9f2990c4ea48fac86"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/fcntl_linux_32bit.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/fcntl_linux_32bit.go",
+      "sha256": "012288300cc487e655953e6c18adb05252b3ab97f655b30f282fb27ecb9375f5"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_amd64.go",
+      "sha256": "0a7627470dce06b95a13b99ed321b89a9b9665e871f500e9ef9a07dd9186e824"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/endian_little.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/endian_little.go",
+      "sha256": "bc06276262c57cf21e35c13ff2f5fdc96c18feb32a055c6201edfa76e95c967f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_386.go",
+      "sha256": "5dd36e95f2d0ccfab556cae4c281f53ea0ad04e71826cdfe95e94cf6c63f3560"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_arm64.go",
+      "sha256": "de7726172f12cd2bb321d40b908852d2aaf95a217fc0240adba2221ab3a28c5a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ioctl_unsigned.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ioctl_unsigned.go",
+      "sha256": "ff4db0e00a889cab526a1fd70694f8063d72f885b0a8ae3b3ff5483a63ae8df8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sysvshm_unix.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sysvshm_unix.go",
+      "sha256": "e9e5031e048cf7c58692650ea14887158c3bedaaba506be63cbd8190cea2c066"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_solaris.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_solaris.go",
+      "sha256": "34d8ce5f072384850072d8ec7585ee97bc2d72434eaea8ef1fb40262809a3abb"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_mips64x.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_mips64x.s",
+      "sha256": "ad37fe507bb5fe75649c60f438dbea75a9e67dfd87b013ba57eaa9eafc8e165c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sysvshm_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sysvshm_linux.go",
+      "sha256": "8f932aac3521059ca3b4156c78b1ec45f1976972d1f70dee14375a1b7a507e44"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_amd64.go",
+      "sha256": "0c9ce3bd3a1ef3e3ebfe138dc118711f0bae444a4a6b875c65bcdce98e758abe"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_amd64.go",
+      "sha256": "02aae16ad0cfd0f0c7619faa57b645c77a4d29e0accd5421d96dc8ce8fdece70"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_386.go",
+      "sha256": "443453636ba638badcf6e2127bcfaec61ad70cfa9b98647badfdda81b9516adc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mips64.go",
+      "sha256": "00864865d92e94ff9d3db0be1a38152ff0d068bef9013bc38a8c7bfc85577941"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_netbsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_netbsd.go",
+      "sha256": "f712a720bab3f9598c897c45e389c6666998899b963c05892fc2e12179cf1ca4"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_amd64.go",
+      "sha256": "78a3e84de88d1840e46872b0b07c04e0b05aca1e0517ae41e1d44d204e93007e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_arm.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_arm.s",
+      "sha256": "aee4126e4b15f53515db886192f7ace1cce06c36b8b7956751ba3d08c3ecc92b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mips64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mips64le.go",
+      "sha256": "25cd50555cb1a282f493e63aec3874801b282281bb65684444f8fa04d8f6f921"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_386.go",
+      "sha256": "e239e3fdd44968ab6b48906b2c7b9fd46be093f3ccba9c1a74f9993f5b163455"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_openbsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_openbsd.go",
+      "sha256": "bc0456ed97d8bb58bed6b4b70959e04215d3393596d92b33a7aa515238349dd1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/race.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/race.go",
+      "sha256": "08df3ead4ae451092de5c3c04b4c2054376426f79a987e2dbe73a646dda13646"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_sparc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_sparc64.go",
+      "sha256": "5f753a308e9454c501c9bdb63eed4c81dfeff2bba50b038ceb79512308832b45"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc64_gccgo.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc64_gccgo.go",
+      "sha256": "6dfa24c210eb72c021e67ec6a4735ae42b3b94907867f45e9a36e3ee78a8e729"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/bluetooth_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/bluetooth_linux.go",
+      "sha256": "72ce84a68d3647cd34f04e9040861333ac9e9f9ac5b00008d41514c79da664d8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_riscv64.go",
+      "sha256": "03821551530bdbce9e731b861fc58079289c4e0086b06856c1077b2220ffadd6"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_arm64.go",
+      "sha256": "7b0db98e291065f74f491fbb408c99f7af7f99208a6e3fd2ccca8f6bccb04b56"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_amd64.go",
+      "sha256": "25b3b0394494814dc7e52c37ac2f319606cdb46ac4abfab55e14ecac60c5428b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_aix_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_aix_ppc.go",
+      "sha256": "260c626e3d43587d50d577ca7387eb2d5b3470e9d092c99b984e4ace7a0ec5e5"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_illumos.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_illumos.go",
+      "sha256": "883dd53a9104fa6ea5dbc3363349d8465ed32663e63f2907d34f59f48dcb4e75"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zptrace_armnn_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zptrace_armnn_linux.go",
+      "sha256": "11dbfe9592da41fdb9689aed2903977c61f22a480bb054f4c9e3c8202df284b4"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_dragonfly_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_dragonfly_amd64.go",
+      "sha256": "a732dabec53544123755d2f6da0dcb19600ec126f532b27322a01a5eedb41a82"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_aix_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_aix_ppc64.go",
+      "sha256": "180e30bed1e9fc2a01617127f35eb0f45bfe01271f47508521be8377d13fda48"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_arm64.go",
+      "sha256": "4f1b38b200d50c0349550fda6c1025d6cd7644d1c8e11896af3c09ff703ed143"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_ppc64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_ppc64le.go",
+      "sha256": "85d23e349cd46926f30af421b50311964c959b3e6ba93c8b2b1b2c0f0a7ff0ee"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ioctl_zos.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ioctl_zos.go",
+      "sha256": "5b92dfbd38c982b63a7c71e4291d20176501f7c1117df19721c1cbc14de86266"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_unix_gc_ppc64x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_unix_gc_ppc64x.go",
+      "sha256": "eccdc8f6dfce151bea174bb9bcb14bd3ace20c96b893cdf34a419d52052227b7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_ppc64.go",
+      "sha256": "85ae531da3a8ebed54bb6b84d95d8682f47632dbc64a7c6dc7ca90dbba89591c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mips64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mips64le.go",
+      "sha256": "f237cf9da6a4d63cf6db2c1dec56123169bc731d4cdd4cdea4dca3a8518e3c2e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/aliases.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/aliases.go",
+      "sha256": "53e7eeba0503ad62ec18cdf2ca51a1785249a8646354439c854148dc57c06fb5"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_mipsx.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_mipsx.s",
+      "sha256": "7f98956068f3f7687b3853b7308df8fc97ab5642ca2ccd7202313cd9f7a7093b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux.go",
+      "sha256": "f6c1d4a8a1ee2b21ced24c3b0152723a82001180747a512b5663ea3d824bf5ee"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mips64.go",
+      "sha256": "d0fc07b157472ad1827d7b2be7ef88605ed66cc9e999d53f73dadde918632799"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_zos_s390x.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_zos_s390x.s",
+      "sha256": "87a6ef3dc4c1f487702ad317748569e25fcb3853529a1139e22226cd3cfcecdb"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_arm.go",
+      "sha256": "d3288c57ed415e241ff252c531a501d30d311323f63aee630a9bc4af2efaf923"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_dragonfly.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_dragonfly.go",
+      "sha256": "c80e592d527f7e27840509603059731990a0242f19f37f51f2908c87b82bf6dd"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_mips64.go",
+      "sha256": "8ff29aece504b5c178f734f3ce9bc601b104bab136d81aabb9e9cad8fe39c901"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mips.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mips.go",
+      "sha256": "f433bb64c948dfb04b844f79b6f6e18c640214d45e7abaaa8b19b6556b1b05c1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mips64.go",
+      "sha256": "0bed5391ecbb1d3a06665c5dfa641c25b5a49dce852dedc9317df8407ebadb85"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/endian_big.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/endian_big.go",
+      "sha256": "e3301465531d68ae0625eb52b10d0056dcbeb55f02c275af76a423e70c0b684e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsymaddr_zos_s390x.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsymaddr_zos_s390x.s",
+      "sha256": "15f6a988dbda1b91bb91d3204ebf9b51424fa3b89cf36284e1084ba0983441f2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_riscv64.go",
+      "sha256": "9d683587b7857d8ff1b2b870c0d4628b1887cc3525b8452e919ab79e1b094363"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_solaris_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_solaris_amd64.go",
+      "sha256": "8be6e25c48202114da5c04e530ee67bf870c7773e1d8ffb3a36e7a5d34d1fc1f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_arm.go",
+      "sha256": "e56137fb527f9ccfca6d63caabf621383f97fc7300ccb8aadd0d38816f374736"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_arm64.go",
+      "sha256": "a1a455883ef3f7a7ef564c4640ad3e69c4e8d0e65f189649ab489799820091db"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ifreq_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ifreq_linux.go",
+      "sha256": "732132edefa39962b6329286afcf187b8c25cfcd8140691079776922804320dc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dirent.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dirent.go",
+      "sha256": "03e3b15a8428e2f1520386291052fd30e5d74ecb4d78c724bae7953d71425be1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gccgo_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gccgo_386.go",
+      "sha256": "d0ba74e31927265f5a40fe5f331d3c68a012a87c4ad3cbe459c474f96bbc5537"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_ppc.go",
+      "sha256": "f95142c4a7908767565e7cc5ee25865156e507e25570d2bcf472b566d6c51aa8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_arm64.go",
+      "sha256": "65397af71c94e188e4dbaa8d31fd811c3c3ae2f1bde8c9506ff41e8c3525d98f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ioctl_signed.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ioctl_signed.go",
+      "sha256": "41979a4113d03024368c7415ea941d032cba902735a046bf9f31d51ecce53faf"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_arm64.go",
+      "sha256": "303bfb27814e71ce84894ef54bf4784f86177eed062c294e54081c0b8c25d483"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_loong64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_loong64.go",
+      "sha256": "670845df7d5a413e0e7fb860b9b238d280dd1095d7cf62d5badf0f9d4c2940ea"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_riscv64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_riscv64.s",
+      "sha256": "cd59298164685165e72b5d3a92d744f14d41aa308c72d7ad2ad9aa2b4e2f59ee"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_unix.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_unix.go",
+      "sha256": "7863093bfa7ec9e564c36992fbf2b7c97244c84d406e5fdc60b72c56a23af396"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin.go",
+      "sha256": "9acbe3cddf093c1b84cc4ca89f143aa0539cf5f0f1b78c4e3a76546008089ad2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_386.go",
+      "sha256": "dc4dba53a028985e3cf8355dc9e2b57d7565d46c60900fe495800f3348a913cc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/fcntl.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/fcntl.go",
+      "sha256": "e8d84df0c6ed38a56014cc73d431aa973f1d298169735eaf9f7d42cbb26f7768"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_ppc64.go",
+      "sha256": "619a499350ae9dca653b75d57c6440a6be245f50a37391103d9ba93149ce3cb4"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_ppc64.go",
+      "sha256": "9a6132b9950cd5c0c5e5779e22a5921a9ded48510d9c8035bf9cf7d23b51f907"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_loong64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_loong64.go",
+      "sha256": "b76ff0e7ca79c368715415c3ddc6744790eae8d948796c1505f5d3e5915d8ef0"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_arm.go",
+      "sha256": "92883018b17ec95c903cc1204498f24eb3e54bffed060963e907666e8edae23f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_386.go",
+      "sha256": "4645835e4288ef10383d66b258ab363d6f95c47b05530e5460cd76b6a0917296"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_aix_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_aix_ppc.go",
+      "sha256": "e05dab83828668d3732014abe9f1e11f62c218990fb9be4f598425c0c1cd49db"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_386.go",
+      "sha256": "cb655debbaf5b4e3a1e4097542c82c80021d85ae789eda1a021f369afc081828"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_386.go",
+      "sha256": "938e2818ede93c15a376677ff997482eedc6a5264f15f90c16f62d432ed7e9f3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mips.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mips.go",
+      "sha256": "f8e7a9ce6754b932449e4046b3a781c7c1df7a873611850921f3a2ccc30a10fe"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_s390x.go",
+      "sha256": "639bb4b84919ced0a37a6adcf2c650faca22c2047469c6be49ceea41b889e59f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_riscv64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_riscv64.s",
+      "sha256": "706ba6d0c95ce47dcdbe2a5442d65777ef1b7c0e55280609060e78e2fadacb5e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_riscv64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_riscv64.s",
+      "sha256": "dab7c6dbca02297e513ff0c8965425fa4c2be333d628d07fa3049920816165f2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_hurd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_hurd_386.go",
+      "sha256": "bfe9660fd2a5a19be10df94c096fcbc1bcf63908b118c22d990df834297999f8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zptrace_mipsnnle_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zptrace_mipsnnle_linux.go",
+      "sha256": "9869c8980e2f50432e76f44ff2681bd62ec524db1828551da2f9f2761262a05d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_arm.go",
+      "sha256": "ff951a51a836fb7c910f4bd5692ecd3de7a2128e028f77f4ec73c6e5b8212d47"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_ppc64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_ppc64le.go",
+      "sha256": "b19a5ff257ba5b7a6ce14397a296b9303bf5d37d6fc78fa4c7851e0d462b5b0e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/symaddr_zos_s390x.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/symaddr_zos_s390x.s",
+      "sha256": "01262578778aa029ff817e964e38e7d68701476cd6334bc881f561921831b940"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_netbsd_arm64.go",
+      "sha256": "d4616b0ed08e79c1e946600e92a36b46c1fcb1762391c7362b7ddd195ebce332"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_netbsd_arm.go",
+      "sha256": "b4a08e2cd9ac780dfa4e5eee2c9a08a34db6077fb84f2cb95c5fff3b82d808a2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_dragonfly_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_dragonfly_amd64.go",
+      "sha256": "3884e33b8c394639bc8ef32d436df7a1520ecffbcc4ce2f4fab77eb1c3cb97ca"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_zos.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_zos.go",
+      "sha256": "05fe500643578c70b627c2b7041faf8e5b00266b7e33d2ff6a1f8e26e3179c84"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mips64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mips64le.go",
+      "sha256": "057848a397460f5fa1a24ae063f49ae0e97ceaa216430dfc2954ec52d4036cda"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_arm.go",
+      "sha256": "c47dbdd515f42c58307c3b4ea330340cb93385fb4ee84864b7e945c32e8b0d49"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_aix_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_aix_ppc64.go",
+      "sha256": "630c6a0a9f909c1138f6008a045affe5df1a3308f2fc1b321fb4fe3916265e69"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_amd64.go",
+      "sha256": "574261a438584430ab6810aa9f239ff81f5b5fc0488fe404d65a38efa2a16b1d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_amd64.go",
+      "sha256": "5c85c582775d15a88f2915818c4216df0ae269bdbad6414d169d0a1b9b024397"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_amd64.go",
+      "sha256": "f0318543125bc3eb846596bebf0f8d672046140c0ad811234abed0212d23f104"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_zos.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_zos.go",
+      "sha256": "387b8e9ec6361dd3176e279ef086a0aa6f3c47f1059250b319edbb2939dc9cb8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin_arm64.go",
+      "sha256": "ca9f22a90e5e81a736c0ad500f015b139cbb05a23ffdbc39906c6feb6975244e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/bpxsvc_zos.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/bpxsvc_zos.go",
+      "sha256": "2424f17c5e4996277e2bb13341f2bd735f1e2a188218c2e9a83e8da33656374f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_ppc64.go",
+      "sha256": "628ca02ce3e9447a92f39cd9ea81efb1dcaea96e9c82ba580a0efcf0687f2f46"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_ppc.go",
+      "sha256": "c51528b4811277557f3f0f4a9b69b9d938e6b7adcfe66cc465c61e12762f1f48"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_darwin.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_darwin.go",
+      "sha256": "9a0bc8af77b4325bb10b651e00b8f7974cc972d0e5456a370f2c46a56181ada7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_openbsd_riscv64.go",
+      "sha256": "7e01f3951c4328c4bd228d5f2c6b7f78e5ed6102c36e227283b283b67da4fd3b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_arm.go",
+      "sha256": "42373bf5c7521282ee975bf8797b6e47dcc6b9685e213e185021c1789adca8c2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_s390x.go",
+      "sha256": "d740f9dde6f1e4b59e03847f93967662ed4c88cbff34212fc7a0c7093180cb5b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_386.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_386.s",
+      "sha256": "9a114d3e93e4eb61429a28c38af9dbd7685c2aacf0bcf3bd85d02c945dbd0a8a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_amd64.go",
+      "sha256": "726898c3fc94154dfb2e0d1f96ff112821fe748bff1c3ed5b55f58aefc404729"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_riscv64.go",
+      "sha256": "9afb6bc5ea5ab652c6ed0ed4d89b958e163b38ec1e10c4977cfce4b836f20519"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_arm.go",
+      "sha256": "c4a25887c53992f81198498d47f20d2cae52b4360da4b352c1a25205809d5605"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_amd64.go",
+      "sha256": "d57c9f92d30c8cef868ec6ef999bc57ea7e244e9324cd230b2deb5ff0c49bfb3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_arm64.go",
+      "sha256": "2f133810ec7a871f96eb09c90c01323b32ef6d9ff1e489145f2ef879f70dc85c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_bsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_bsd.go",
+      "sha256": "53d6db23c6307444ad18512ee160159c175608c0d424a86ec22dec6b28eeda65"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/pagesize_unix.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/pagesize_unix.go",
+      "sha256": "5fea300c32898efe55341abb39489aeac76f81ea9df513f68d1b2556be7b48a3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ioctl_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ioctl_linux.go",
+      "sha256": "92077ae06dab77329e5d7d6ed876e745497cce67554ad5e86145d7471eaa9a9b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_arm64.go",
+      "sha256": "87173066b52875e607ae94b463d380d31c4bd643242544bae1e87afd7c2eb132"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/mkall.sh",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/mkall.sh",
+      "sha256": "c81aa86e5c8f168f0281b9d0db94ed9e4f1a8e1b6ea1267f1c356d0e594d5537"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sysvshm_unix_other.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sysvshm_unix_other.go",
+      "sha256": "b513c4e9cd077df2b1452bd645abcc3e252ec28ef44cf4e2a984d94bd5464fb3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm64.go",
+      "sha256": "d58e01a7290be1751fba4e72dcc654e8c9c1bf4084fea702ea67a41b04cb3c31"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_386.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_386.s",
+      "sha256": "790fd7c184c61a23c71b47ca48c3c8ce8ea7b305be61e0c59f737c5e8672ce3a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/env_unix.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/env_unix.go",
+      "sha256": "bcb73ccfc5a8dae1f59e4debba69e0f600155b947f358c939bc753443a7a8007"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_mips64.go",
+      "sha256": "19125ecf94a0721ad4bcd33d851472136d8ad4f178c5935e1879a18f544cf7a0"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_dragonfly.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_dragonfly.go",
+      "sha256": "ca6c99e3061644a02a28d20b6b8e6eb4aa50490511528a6b34cf7070f0f44e2c"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_386.go",
+      "sha256": "ef763a308139bb402c2c802bc9d63c903f34288264b33bf7b7b14153dae562cf"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/mmap_nomremap.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/mmap_nomremap.go",
+      "sha256": "f6166771a7d9a6c116617b6e21a15b020ddf709b39162c8596e0880cef3ce4be"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_arm.go",
+      "sha256": "37663f6c7d26928fb53c78397eed495133c971df42b3f5f29c9ce03207d09e6f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_386.go",
+      "sha256": "248162a04517fd9f5076d8e14aba165c44579fac8f72f30fe53599d02d163e45"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_arm.go",
+      "sha256": "3cf2893961f37c2368365b6e89b586bdf3ec73becfe0c4c4f6d0bc702d61d731"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_s390x.go",
+      "sha256": "65e81bfa10bea8041af51304a960c30b810ce935cd560521434647aad49caace"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_arm64.s",
+      "sha256": "6a0a8d0164171909ddbd3e99626299825b8d72f644c705ed0b34986ce5ec1832"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_zos_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_zos_s390x.go",
+      "sha256": "0bce46788df89d5046f2fb01dfd0a4117ea6d9fa89c7e87d0c2d0ca45c1c8dfd"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_arm.go",
+      "sha256": "844a7e43d9ff569b7c77c1216adc94662afcd25934a82249be35cea34a8ca400"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/sockcmsg_linux.go",
+      "sha256": "51d948aa226aa043c2760288aa883f9dbd53b9d65cf8bc20215146fc016dde6f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_zos_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_zos_s390x.go",
+      "sha256": "3dc9830a788d0bff4aeb155d3cba8206471744ef1f65155cf60d279e12bdd461"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_riscv64.go",
+      "sha256": "997f75783bed55c60e65a356139d616ed0da2bee276ccdbfeea255f6786c5ddc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mips.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mips.go",
+      "sha256": "b83a2bc2f8b0d81000d7cf12d28dccc883481539652c9b912ecffbf183c43a89"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_amd64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_amd64.s",
+      "sha256": "d94fae65c93ac159a4cc4f7eee124064656ca35cdba022df93e493c034b06d0e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_aix_ppc64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_aix_ppc64.s",
+      "sha256": "5a50f8f52ea89a7c638bdd6798f576523ecfc1e4ec2cb657d445f1a7dc0dfab2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_ppc.go",
+      "sha256": "8eb4060a172ffd1557719048fced10473f948c2ecae28e06050edb5d2705c9c1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_sparc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_sparc64.go",
+      "sha256": "1cee09448d5ec7dbdc2df4aa752a8320155f15476355af437fff1b2b3ed93ab1"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/timestruct.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/timestruct.go",
+      "sha256": "d0d07c2481ce2692f4e5728d65ccab1d105ecf64f52ac6b9a923ef106088a249"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_arm.go",
+      "sha256": "b293bd54a62f2d9104b0244f2b4140b23da73902916b5c79091a34ab6831477d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_amd64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_amd64.s",
+      "sha256": "395c6c30cb254891c975694c362ae83717427301771a1f893df5175f93bba0cb"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/mkerrors.sh",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/mkerrors.sh",
+      "sha256": "6f1980f17315b51ecd2deb232e055fda64006917a459e3e47760f045ed4ac67d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_dragonfly_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_dragonfly_amd64.go",
+      "sha256": "edbdb3562f740dcdcbadc0e8a651841429d5c7342e67b8063c6cea0edf871754"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_openbsd_mips64.go",
+      "sha256": "a51aa0ef1d1a00512782f0972cb3363f10bf91243eb8ae12e47e72828f53aebd"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_loong64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_loong64.go",
+      "sha256": "cc4951318b238e1f90fa665432eb89ad1cf6b9d5288abdf80b33fa382a98adb3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_libc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_libc.go",
+      "sha256": "8f249670f3576e501a7d9d9efb839e8dff2f3f5b4cd1b0811d512517c682f219"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_netbsd_386.go",
+      "sha256": "1afde75a0285d44e60306ef59a47b194eb02f174aa9798ac0ff7838f99f07df9"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mipsle.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_mipsle.go",
+      "sha256": "daba89adfe49eb4d1500b428a768bfb6cba83f8dc146db1766bc69c4b66d1c98"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysctl_openbsd_ppc64.go",
+      "sha256": "dd0bc67bf9c9f136dc41aa88a90680648b2aa1f95b1dbf238f2d77556a409baf"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc.go",
+      "sha256": "d097275c6bb77738a93bf819430a440fd17968bb57b969cd28932c9ae03ff978"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd_arm64.go",
+      "sha256": "f3016c9d290e207f21023e6afe743e981dfcf3218418db2e62808dc3f52e32de"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_darwin_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_darwin_arm64.go",
+      "sha256": "73c5828ef7f395531381fc908e8869b21564d2cc9c02382ae6714a2d2f46a2ac"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_solaris_amd64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_solaris_amd64.s",
+      "sha256": "fb0c083f4b4f98ed0654d6104bb5bcef5be5c6c4f3e53129246b33e82aa3babe"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_hurd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_hurd.go",
+      "sha256": "1deff496d06247a591b292fb32bb0f5ec9c1f4a53f76bd5a97653bca5f195a06"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_riscv64.go",
+      "sha256": "67d27d478fc096d1a1bc958216ad4e956cb8b35a8e778e72471369d0809cfff3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+      "sha256": "c936e7c89a3c506c64d73cfc4a8a3cddcd4414def5fbf545245337f716622438"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd.go",
+      "sha256": "27e16e5e97daa0d01b256c9a7d68f8076fc9c6e46be05465179a327ee997a3ce"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_amd64.go",
+      "sha256": "36e0dc5f9f9b24f6bdaabc811f444e4c226325ac67332699027884b4de429b1d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_386.go",
+      "sha256": "976af06ce4ac678d026e22a06a6274a29d57ccd2771170b5f2fc2057bb48ac45"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_s390x.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_s390x.s",
+      "sha256": "f9205625a4e32073588696dda6e8971f2f19998b4bc076bce6ec08ee6d6eb26f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_openbsd_ppc64.go",
+      "sha256": "0c6873a1bd84d6fde93cfda412e16c8a67ad00d42fe11afc4a429954d379a98d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/xattr_bsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/xattr_bsd.go",
+      "sha256": "b6f5db793b511dab8b925b61165983980b7679d897d39f9e44a2277e61e00ac8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_ppc64.go",
+      "sha256": "cdea7b2a72bfd4097983492ed13b2ca161f9685c446c6de720bed246898d811a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_amd64.go",
+      "sha256": "5ab32af89fa623aaa5c2d56e4ef07fc849a258160f0abb9d2b24cc9b7bcc4028"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/readdirent_getdirentries.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/readdirent_getdirentries.go",
+      "sha256": "db3a5b0e169d6f2431e3a145d2a3cc4374330e29d40378cb3fb26ede4fcd813d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_arm64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_arm64.s",
+      "sha256": "f7740a9d925eccd280e54e7971a36508a7d2856d9ef996a394ad5cfd80bec8c3"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_s390x.go",
+      "sha256": "cd3d6cfd063c58be4cf85428cb75d6df798b5146f9786b4f17e30cfc4100cc0d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_freebsd_arm.go",
+      "sha256": "58d9c373407b0b2f2586880c821abb4b226addb5ddded76231a3100aa257dffb"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/dev_dragonfly.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/dev_dragonfly.go",
+      "sha256": "125802ffd01c98daddf86bd57960f51f7dadccb15b530c48e6a24f4f1c697fba"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gc_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_gc_386.go",
+      "sha256": "4b7f4eb1f9ecf86005b6aafbe0aed40dd9a0eef685ed86bb808afb25f15cfb7e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/gccgo.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/gccgo.go",
+      "sha256": "e2fa0c806b04a17e3e3c42865d85d825c391871dc6517e5aef10a13f4c7dc977"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_aix_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_aix_ppc64.go",
+      "sha256": "105ad1ebe5dabeafad78d102afcc6231e674e81dbe157f4a48e7c3373e23dec0"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_arm64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_arm64.s",
+      "sha256": "9d1514c08da093cd38b77f03ff5fe265c16500a42295b32c66509dc828a34045"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zptrace_mipsnn_linux.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zptrace_mipsnn_linux.go",
+      "sha256": "e9be9bf128adc6660fbb4680b449a4ed9fcda027f5ebf35cd42df4065ffc79a2"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_arm64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_darwin_arm64.s",
+      "sha256": "7541d4a2d1e71a5ca72d1445adecef54c636ae849bb34e3194dd38e46bdc5a3b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_amd64.go",
+      "sha256": "eb26e476e74bffd32e69b33f8c2bb9e692820a073f92570085af78916f33b30a"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_netbsd_arm64.go",
+      "sha256": "0c78cdd9794b69d4936425b6296ee9945d56cdc42a2dcdd7f632db7ad6f82312"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_riscv64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_freebsd_riscv64.go",
+      "sha256": "00b371a983b3502c066b0c0d75a911f79f84aeac30923f7a7a5283ca94755bea"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_zos_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_zos_s390x.go",
+      "sha256": "c1578f806e58df31b038f3d3e93c0be6a7f739e2fa53a2b509cdd3c48949c0ff"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_darwin_amd64.go",
+      "sha256": "7a180893c051cc50d668414ce2ae60da968b7303aa3b1ebb816fcb0619b7faa5"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_freebsd_arm64.go",
+      "sha256": "a3045fd79c8c8d1fc5ffd48d5dc6a0fe27dd8daab2cf22053479acfaf39b002b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_illumos_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_illumos_amd64.go",
+      "sha256": "6dbad6fb56bf5533b9a5a75edca9a37d7b1a2740155fc9db4761ee39422f77a8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_alarm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_alarm.go",
+      "sha256": "eede15c54c7c4dfc0691ae0e646fd31aca15bfd72f53783081e829cd150b19e0"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_ppc64.go",
+      "sha256": "4b34dd8ed1524ff65e590cc4a53f3a3d3993cf33953e15e36228b0dcc11990f7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_mips64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_openbsd_mips64.go",
+      "sha256": "ed990700f0194f8bc9b2f030365848c09ae8a9bc33a00028935ff26724caa8a7"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_aix_ppc64.go",
+      "sha256": "d66e0f51215071990de1968d52e80be0d57c2d49b3ad0ca9cd9448859d04fff8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+      "sha256": "4008e3ba2768c6e74c2543ab438a5f8cf30fd06a86cd13dc8d7142740b432246"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_ppc.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_linux_ppc.go",
+      "sha256": "564b0505c8a8a4bcede469bbc88526f2b5776937c7f5eb9e1f60e5f5b9d1d5b0"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_ppc64x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_ppc64x.go",
+      "sha256": "bcd37d7547c7f2038eaf1a70bb5084e79bbdc12f6e83a27f4c8b4438e5db9f0e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zptrace_linux_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zptrace_linux_arm64.go",
+      "sha256": "3148ef332ae164e19e447a3859d35c96dd56de0833f22f622d5e73f9a0d1c009"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/pledge_openbsd.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/pledge_openbsd.go",
+      "sha256": "e90f0adacfae47941c205d45c8fc04ef2095530850f966f9a074fd794a250d33"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/race0.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/race0.go",
+      "sha256": "8a78192af2b20cd177f78e3761e10d66567373cef3b7671aa3c7912d65de4c90"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_mipsx.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_mipsx.go",
+      "sha256": "1222512a8caceb2c82273cede87622c66b7beff1de9e1d200968ab1f73fb0f61"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_solaris_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_solaris_amd64.go",
+      "sha256": "e2ba0e91f4560ea11c6317f5e3da7d8aa30e09022e1533045028ebaa975643f0"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_darwin_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_darwin_amd64.go",
+      "sha256": "fab8f5a86e8c84502a7978327a57b65423e84cc50da33c0cdb5020e23411d7ec"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_darwin_amd64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_darwin_amd64.go",
+      "sha256": "4b5206af23653e05e1387725e20213ff7c9792ab60aaa9298eab7a148394fd1b"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_sparc64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_sparc64.go",
+      "sha256": "2c00483904faa427868af63e5b2c03b7eb46fe9b50575721d1087f8f0a63baf4"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/readdirent_getdents.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/readdirent_getdents.go",
+      "sha256": "50e29bed47a256b79cb3754f43d0f8c1a5ea762e400bf809d0eb44d16ddd4714"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_386.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_linux_386.go",
+      "sha256": "cf9aef0554ed6469e04ff50446853db341412e68c1bef49fe3bebc325876a3e8"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_mips64x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_mips64x.go",
+      "sha256": "f9d7288743218b0cc5077844164087f7c2c124c592036f116f991ea62f47c8bc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_ppc64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_openbsd_ppc64.s",
+      "sha256": "212bd4931f1bc13ffa7572e9ce0d0841b90390f521d59e6d5214550c2087aa5e"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mipsle.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsyscall_linux_mipsle.go",
+      "sha256": "c4a50583e5433b10214c58c5f77ab9a041b1d300a2d9761c537281a7e3f197bc"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_ppc64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_bsd_ppc64.s",
+      "sha256": "7680b5f4d70dba1d2654b31e42b7d32d759991c41f733a294791b3b37e840323"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_arm64.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/syscall_linux_arm64.go",
+      "sha256": "d17ef10bdd9203e9edbe248633e0bcb6cd60fc2cfe37c5cd82dc37585376a87d"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zsysnum_netbsd_arm.go",
+      "sha256": "eb431dca837d55447ffb0d5dcd3e7a198d3077b1a0c71d010c3abb7b01210616"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/zerrors_zos_s390x.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/zerrors_zos_s390x.go",
+      "sha256": "da659964e38844310697c5b7782c7d836251607b34e6299b46182578ecd63a16"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/fcntl_darwin.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/fcntl_darwin.go",
+      "sha256": "fb6aa54ed72a392548bcd7c79a10ce16e9ed70da90492ef13346e2419fa52d3f"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_loong64.s",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/asm_linux_loong64.s",
+      "sha256": "e15e4ee47b7871b4dad52c86a33b4ee31116cbf593260b02b116215c68507c69"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_arm.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_freebsd_arm.go",
+      "sha256": "c5838185757d09f249afdb0d3d9a98a4db808c5035b5f34d4c3910300c6e9ec6"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mips64le.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sys/unix/ztypes_linux_mips64le.go",
+      "sha256": "cb31a3be6c416c9ae4be636a5e17d581b9b05eb75803bd3da5f69619f4040bb9"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sync/LICENSE",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sync/LICENSE",
+      "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/golang.org/x/sync/semaphore/semaphore.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/golang.org/x/sync/semaphore/semaphore.go",
+      "sha256": "c36737088c3a0f8404a813ebd113b472ac819090b241d57f121fe9b40ec2e2af"
+    },
+    {
+      "path": "legacy-go/memscan-source/vendor/modules.txt",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/vendor/modules.txt",
+      "sha256": "93e2e86bca21d0ecc3b9c6b509a6f18acb0d0465dd2518f37bfd54b251d77e30"
+    },
+    {
+      "path": "legacy-go/memscan-source/permissions.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/permissions.go",
+      "sha256": "8d0b23c346f5a8c27e018bb7759231d1cc2746d4f0e685d33e91f8eb1cd8583b"
+    },
+    {
+      "path": "legacy-go/memscan-source/virtual_region.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/virtual_region.go",
+      "sha256": "6129419ff5e68ea27f5250fe701d0a713a925d146f58fb0c3f9350d0f34cb338"
+    },
+    {
+      "path": "legacy-go/memscan-source/deck/process.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/deck/process.go",
+      "sha256": "016c4e46685d4d6c73f8d37e8ea130f7e1b019c44d1bd136fdb2df74078f3213"
+    },
+    {
+      "path": "legacy-go/memscan-source/deck/deck.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/deck/deck.go",
+      "sha256": "06033a7347938872b6227e43b502ab6f24cc83981daf21fa35f7d118f1068e14"
+    },
+    {
+      "path": "legacy-go/memscan-source/deck/sys.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/deck/sys.go",
+      "sha256": "08480d7e5fa9c64d7f423a9eaca05521c917574b69c9f7230b90639f34839a2e"
+    },
+    {
+      "path": "legacy-go/memscan-source/region_reader.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/region_reader.go",
+      "sha256": "9fb52f0ceea8a661e2b5fe0e30345396ba5f655f6283c17a49dee0ce3c950cf3"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/options.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/options.go",
+      "sha256": "53d2242c473cf6831ca5e1c8b353f0042eaf2c4c50096b2f78ae58350bf0a847"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/types.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/types.go",
+      "sha256": "e3552a9c6b820fb67c5bdb03530cf1ac4699cb8c768d996c5633a6fa01996612"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/scan_float32_vectorized.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/scan_float32_vectorized.go",
+      "sha256": "2d1fca87e36616902db853d192de811350632e8d6938658534a7d3dbbd9cf681"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/scan_float64_vectorized.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/scan_float64_vectorized.go",
+      "sha256": "ba4c3219103c58574fdc78a19402576868ecc77c94799b2f1134ef6e81c2ebcc"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/scanner.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/scanner.go",
+      "sha256": "a5f3e663109bbc53b33a9e4b4a5738b0ac29f7d3790034cd7d3a60bc29a73a82"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/rounded_float_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/rounded_float_test.go",
+      "sha256": "7703c8ed3f7da93ef6b0736648f32d8596637a8446a56219960d6b397f8e66af"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/value.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/value.go",
+      "sha256": "e33b3a2a68b8df19958860b1ec8ec5cace07aeee4e570536a0625019b0d7b7ac"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/collector.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/collector.go",
+      "sha256": "7f89f1c0d4811b31f1fd7dec7a1f880d3102af33a17735babef026b25f59b486"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/scan_float64_rounded.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/scan_float64_rounded.go",
+      "sha256": "fedbd2354327cd34658f7e23fd7136d926f1ea1015606d6e5dc0bfb135428149"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/rounded_float.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/rounded_float.go",
+      "sha256": "909e0b7bb5d92686208c4a4061e680f10cf022a389f05bfa7e9f94c637229a80"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/scanner_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/scanner_test.go",
+      "sha256": "cc95d1538b47ea5828e19ccd91d66449ee4ae9da945a54c66340775e4f9158f7"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/gen/gen_scan_float_vectorized.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/gen/gen_scan_float_vectorized.go",
+      "sha256": "80249c832d5e8ef13082b6cdc9063086fc868ad91a8498c7d9f4d13cec735705"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/gen/generate.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/gen/generate.go",
+      "sha256": "d8b12b70b22d411d67ab57302ac8ad9a85b0879fdb348e8eeff5940d2ffc96de"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/gen/gen_scan_float_rounded.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/gen/gen_scan_float_rounded.go",
+      "sha256": "40a8a89ad3ef6dbc35bd3b2796dbc61676117d7a8ab821fa8cadb06535a66130"
+    },
+    {
+      "path": "legacy-go/memscan-source/scanner/scan_float32_rounded.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/scanner/scan_float32_rounded.go",
+      "sha256": "acf649293b47fde6fb4bd278bf39906ce0531b93c199ec986c915aebd557b5ec"
+    },
+    {
+      "path": "legacy-go/memscan-source/memscan.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/memscan.go",
+      "sha256": "392d410d7593c92d37cd983f03d3dcb4fc11d4e94643cab938b5e4f4e24cbe41"
+    },
+    {
+      "path": "legacy-go/memscan-source/regions.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/regions.go",
+      "sha256": "8ac63cbc3b4a05a298a69b73bcf3797fc58b169b5849fa9568afb7ac3566ca64"
+    },
+    {
+      "path": "legacy-go/memscan-source/pool.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/pool.go",
+      "sha256": "1e1773c4167c7df557960d10c96601c9343d20a56fcd7f8c1a9835d9a24dca1e"
+    },
+    {
+      "path": "legacy-go/memscan-source/maps_test.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/maps_test.go",
+      "sha256": "90fb6ec00a3cd60d975168bfb48a1b2b6a9f1228f3e5f67eeb77af23b1c1d64e"
+    },
+    {
+      "path": "legacy-go/memscan-source/mmap.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/mmap.go",
+      "sha256": "4a8e082d853aabec55f90e2dcefa46fe4e8c674dc407b39b0c2f629a9430aba9"
+    },
+    {
+      "path": "legacy-go/memscan-source/memscan_first_scan.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/memscan_first_scan.go",
+      "sha256": "399eb27cbe915e73e3c13795c453ed4ec38540bd129e54e2f326b2d46397f994"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/memscan-cli/main.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/memscan-cli/main.go",
+      "sha256": "27215a9ad9c52935f8979d9018ca1f5d4df528973cc2582051dfe2b5fe7a7426"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/memscan-cli/display.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/memscan-cli/display.go",
+      "sha256": "bc8ecdba0253e6a197dde2eb09c9d6d9e821461e4a75aa42710ce603285123ce"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/memscan-cli/Makefile",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/memscan-cli/Makefile",
+      "sha256": "e0787dae9f4126b83d1911d4c391543ed2d1ec8e1fca9700656890e57c66082e"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/memscan-cli/console.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/memscan-cli/console.go",
+      "sha256": "34fc20edb262787735fb0832b5d0f262b05ad7666f5ad477713370f8415e396c"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/backend/export.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/backend/export.go",
+      "sha256": "86742be4c36c421a3aa8822239e720bb84a2ad31a8136da51e6952dd13c989ea"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/backend/main.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/backend/main.go",
+      "sha256": "d1bdddfbd710628d578c60a6d454d049239da2abaa539506efff722cb4a62759"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/backend/Makefile",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/backend/Makefile",
+      "sha256": "96f9e24bcf960cdf67906f7435e625c23081757469f5fa2758bf48de6c8f268b"
+    },
+    {
+      "path": "legacy-go/memscan-source/cmd/backend/app.go",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/memscan-source/cmd/backend/app.go",
+      "sha256": "0ec9b37bab88709d827aacf1b5f5b6a5d03a7c1652b709d07577041620bf4df6"
+    },
+    {
+      "path": "legacy-eden/native/eden_xor.c",
+      "archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "entry": "native/eden_xor.c",
+      "sha256": "e03f9f0e17e9d5fac88648a6f78fe1243056d609379f50ca363ca00f83ef62b4"
+    },
+    {
+      "path": "legacy-eden/native/eden_fastscan.c",
+      "archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "entry": "native/eden_fastscan.c",
+      "sha256": "b5a76755060c9008a97e7f36d15b57727a579f957f489118f6d13120ef5e7e9b"
+    },
+    {
+      "path": "legacy-eden/native/eden_scan.c",
+      "archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "entry": "native/eden_scan.c",
+      "sha256": "2660a409902b6cefe3faa5b9811d1371601fbaef66e9d344487500a569e692ae"
+    },
+    {
+      "path": "legacy-go/LICENSE",
+      "archive": "RerollPlus-source-v0.6.0-VBA-M-Experimental.zip",
+      "entry": "RerollPlus-Source/RerollPlus/LICENSE",
+      "sha256": "fa241dd35e5fb55fea1b0ed6676ffe771ffbc9d3f2b2b21852a828ad937754dc"
+    },
+    {
+      "path": "legacy-eden/LICENSE",
+      "archive": "RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+      "entry": "RerollPlus/LICENSE",
+      "sha256": "fa241dd35e5fb55fea1b0ed6676ffe771ffbc9d3f2b2b21852a828ad937754dc"
+    }
+  ],
+  "unresolved_eden_memscan": {
+    "runtime_path": "Malory/bin/eden-memscan",
+    "sha256": "e06f75aaaafb09c16a658d701f3f3789fc1bfac882f6f322a4c24accc3146654",
+    "upstream_commit_from_binary": "bd6bd26608e1291f4b4c25d64a607ce528e5eeac",
+    "upstream_version_from_binary": "v0.3.0+dirty",
+    "modified": true,
+    "toolchain": "go1.25.4",
+    "missing_tree_documented_at": "RerollPlus/EDEN_v0.6.10.md within RerollPlus-source-v0.6.16-Eden-Guest-ARM64-Debugger.zip",
+    "required_source": "source/kayon-memscan/ with custom cmd/eden-range, plus exact source revisions for accompanying local modifications and build inputs; unmodified upstream is not enough."
+  }
+}

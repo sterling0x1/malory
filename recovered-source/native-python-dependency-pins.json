@@ -1,0 +1,38 @@
+{
+  "capstone": {
+    "version": "5.0.9",
+    "wheel": {
+      "filename": "capstone-5.0.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/39/17747862222bb062e86b501f1f148d5ff589b77908b080d30f7f085cbfb7/capstone-5.0.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 1485316,
+      "sha256": "273fd8d747d2e35c88f91450be51a603ecfaafb00d96d9f315dcb8689c86193e",
+      "native_file": "capstone/lib/libcapstone.so",
+      "native_file_sha256": "a0897f809e062bdb2a84a6aca71707648e1b9420949b549fe8946f612c22dc84"
+    },
+    "sdist": {
+      "filename": "capstone-5.0.9.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/39/01/6516910f546fbb996068207b9dd0229b14bc8dae223114d5e0e27d3cad11/capstone-5.0.9.tar.gz",
+      "size": 2947300,
+      "sha256": "0429af292ddc604d3c9344696807e281d5e728db029f00e6a4ea9e3bff1aac9e"
+    },
+    "bundled_library_matches_official_wheel": true
+  },
+  "keystone": {
+    "version": "0.9.2",
+    "wheel": {
+      "filename": "keystone_engine-0.9.2-py2.py3-none-manylinux1_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/01/5c/40ffbec589262f49ff7c463d96ff0bfab0fbd98d9d869c370a70853a13fb/keystone_engine-0.9.2-py2.py3-none-manylinux1_x86_64.whl",
+      "size": 1766182,
+      "sha256": "5a5316a34323620b1bba31dcfe9e4b4ca6f0c030e82fc7a151da7c8fbe81a379",
+      "native_file": "keystone/libkeystone.so",
+      "native_file_sha256": "aea587fa04e9c9296c1ab237db429b903a5861e302603eccdabe323f7dda99c9"
+    },
+    "sdist": {
+      "filename": "keystone-engine-0.9.2.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/0a/65/3a2e7e55cc1db188869bbbacee60036828330e0ce57fc5f05a3167ab4b4d/keystone-engine-0.9.2.tar.gz",
+      "size": 2813059,
+      "sha256": "2f7af62dab0ce6c2732dbb4f31cfa2184a8a149e280b96b92ebc0db84c6e50f5"
+    },
+    "bundled_library_matches_official_wheel": true
+  }
+}

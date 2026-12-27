@@ -40,6 +40,8 @@ const MainActions = (props: MainActionsProps): JSX.Element => {
 
   return (
     <Focusable
+      flow-children="row"
+      navEntryPreferPosition={2}
       style={containerStyle}
       onGamepadFocus={() => {
         setIsHover(true)

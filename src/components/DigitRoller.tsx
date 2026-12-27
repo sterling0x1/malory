@@ -22,6 +22,7 @@ interface DigitRollerProps {
   autoFocus?: boolean
   mute?: boolean
   isFullscreen?: boolean
+  onNavigationButton?: (event: CustomEvent<GamepadEventDetail>) => void
 }
 
 export interface DigitRollerTheme {
@@ -77,13 +78,6 @@ const DigitRoller = (props: DigitRollerProps): JSX.Element => {
   }, [meta.length])
 
   useEffect(() => {
-    // 当使用触摸点击改变了焦点, 退出编辑
-    if (!isHover && isEditing) {
-      setIsEditing(false)
-    }
-  }, [isHover, isEditing])
-
-  useEffect(() => {
     if (!prevIsEditing.current && isEditing) {
       props.onEnter?.()
     }
@@ -98,11 +92,14 @@ const DigitRoller = (props: DigitRollerProps): JSX.Element => {
     if (!isEditing) {
       return false
     }
-    if (!props.mute) {
-      PlaySound(ActionSoundEffects.DigitRollerTyping)
-    }
-
     const button = event.detail.button
+    if (button !== GamepadButton.DIR_LEFT && button !== GamepadButton.DIR_RIGHT &&
+        button !== GamepadButton.DIR_UP && button !== GamepadButton.DIR_DOWN) return false
+    // The direction belongs to the digit wheel, not the surrounding Decky focus grid.
+    event.stopPropagation?.()
+    event.preventDefault?.()
+    if (!props.mute) PlaySound(ActionSoundEffects.DigitRollerTyping)
+
     const maxLen = digits.length
     const { charset } = meta
     if (button === GamepadButton.DIR_RIGHT) {
@@ -146,14 +143,12 @@ const DigitRoller = (props: DigitRollerProps): JSX.Element => {
 
   // A: Min
   // @ts-expect-error: supports returning false for bubbling despite void type definition
-  const handleOkButton = (event: CustomEvent<GamepadEventDetail>) => {
+  const handleOkButton = (_event: CustomEvent<GamepadEventDetail>) => {
     if (!isEditing) {
-      // 未使用onOKButton时, A 本身就是默认 Focus 触发 onActivate
-      // 但使用了onOKButton后, 即使返回 false 也不再冒泡
-      // 导致无法获取焦点, 这里使用click强制focus
-      // 或许有更优雅的办法, 但这至少起作用了
-      ;(event.currentTarget as HTMLElement).click()
-      return false
+      // Enter wheel edit mode directly. A synthetic click shifts Steam's focus
+      // to a neighbouring button on some Decky/SteamOS versions.
+      if (!props.disabled) setIsEditing(true)
+      return
     }
     // 将当前光标位置设为 0
     if (digits[cursor] !== '0') {
@@ -265,6 +260,7 @@ const DigitRoller = (props: DigitRollerProps): JSX.Element => {
     <Focusable
       autoFocus={props.autoFocus}
       onGamepadDirection={handleDirection}
+      onButtonDown={props.onNavigationButton}
       onSecondaryButton={handleSecondaryButton}
       onOptionsButton={handleOptionsButton}
       onOKButton={handleOkButton}
@@ -272,7 +268,10 @@ const DigitRoller = (props: DigitRollerProps): JSX.Element => {
         setIsHover(true)
       }}
       onGamepadBlur={() => {
+        // Only an actual loss of native focus leaves edit mode. Hover updates
+        // may arrive a render later when Steam changes the active tab.
         setIsHover(false)
+        setIsEditing(false)
       }}
       // @ts-expect-error: supports returning false for bubbling despite void type definition
       onActivate={() => {

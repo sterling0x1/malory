@@ -1,0 +1,36 @@
+/* Verify the SHIPPED bundle's focus hierarchy rather than assuming source changes were compiled. */
+const fs=require('fs'),assert=require('assert'),path=require('path');
+const d=require('./ui_source.cjs')();
+const base=path.join(__dirname,'../src/components');
+const scope=(left,right)=>{const a=d.indexOf(left),b=d.indexOf(right,a+left.length);assert(a!==-1&&b>a,`missing compiled section ${left}`);return d.slice(a,b)};
+const native=scope('function NativeActionGrid(', '/** Persist original Reroll UI');
+assert(native.includes('"flow-children": "column", navEntryPreferPosition: 2'),'Tools/Fuzzy grid columns preserve X');
+assert(native.includes('"flow-children": "row", navEntryPreferPosition: 2'),'Tools/Fuzzy action rows preserve X');
+const mgba=scope('// mGBA emulator adapter:', '// One native trigger event');
+assert(mgba.includes('className: "rp-mgba-panel", noFocusRing: true, "flow-children": "column"'),'mGBA panel supports vertical native navigation');
+assert(mgba.includes('className: "rp-mgba-results", noFocusRing: true, "flow-children": "column"'),'mGBA compact result rows support vertical navigation');
+assert(mgba.includes('"flow-children": "row", navEntryPreferPosition: 2'),'mGBA two-column controls navigate horizontally');
+const tools=scope('function MaloryTools(', '//'), // re-evaluate if marker earlier than component conclusion
+      fullTools=scope('function MaloryTools(', 'const uiFuzzyCache');
+assert(fullTools.includes('className: "rp-sync-row", "flow-children": "row"'),'Tools process actions support Left/Right');
+assert(fullTools.includes('"aria-label": "Debugging tools tabs", "flow-children": "row"'),'Tools sub-tab arrows support native row navigation');
+const process=scope('const GameProcess = (props) =>', 'const DEFAULT_RESULTS_THRESHOLD');
+assert(process.includes('className: "rp-process-finder-options", "flow-children": "row"'),'process finder header native focus row');
+assert(process.includes('className: "processes", "flow-children": "column"'),'process results native focus column');
+const fuzzy=scope('function FuzzyScan(', '/** Shared primary navigation');
+assert(fuzzy.includes('className: "rp-fuzzy", noFocusRing: true, "flow-children": "column"'),'Fuzzy tab vertical navigation');
+assert(fuzzy.includes('className: "rp-fuzzy-init", noFocusRing: true, "flow-children": "row"'),'Fuzzy snapshot/budget horizontal navigation');
+assert(fuzzy.includes('className: "rp-fuzzy-coverage", noFocusRing: true, "flow-children": "row"'),'Fuzzy coverage field/check horizontal navigation');
+const results=scope('const AddressList = (props) =>', 'const ScanResults = (props) =>');
+assert(results.includes('candidate < 1 || candidate > props.maxPage'),'no invalid page changes on Left/Right');
+assert(results.includes('return false'),'out-of-range directions bubble to Steam');
+assert(results.includes('onFocus: () => setActiveIndex(index)'),'result selection still references result index, not PID');
+assert(!results.includes('setActivePid'),'process selector focus must not pollute results');
+const tabs=scope('function TopTabs(', 'return { useSession:');
+assert(tabs.includes("'aria-label':'Malory main tabs','flow-children':'row',navEntryPreferPosition:2"),'Tools/Search/Emulator Search header native row');
+assert(d.includes("const mainTabs = ['tools', 'search', 'emulator']"),'three main tabs');
+assert(tabs.includes("'flow-children':'row'"),'subtab arrow row');
+const roll=fs.readFileSync(path.join(base,'DigitRoller.tsx'),'utf8');
+assert(roll.includes('onGamepadDirection={handleDirection}'),'original DigitRoller direction handling retained');
+const memory=fs.readFileSync(path.join(__dirname,'../README.md'),'utf8');assert(memory.includes('Universal XOR'),'universal XOR description preserved in consolidated documentation');
+console.log('PASS: native focus groups in main tabs, Tools, mGBA, process selector and Exact/Fuzzy results; DigitRoller preserved');

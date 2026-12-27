@@ -1,0 +1,50 @@
+const assert = require('node:assert/strict');
+const {createShell}=require('./bench_harness.cjs');
+(async()=>{
+ const rows=[{address:'0x1000',bytes:'48894310',text:'mov qword ptr [rbx+0x10], rax',size:4},
+             {address:'0x1004',bytes:'488B4B14',text:'mov rcx, qword ptr [rbx+0x14]',size:4}];
+ const site={id:'s',count:1,pc:'0x1000',verified:true,registers:[['rbx','0x4567']],instruction:rows[0].text};
+ const watch={engine:'debugger',sites:[site],hits:1,address:'0x4577',length:4,mode:'write',running:false};
+ let calls=[],edits=[];
+ const shell=createShell({components:true,backend:{malory_pc_debug:async(action,args)=>{
+  calls.push([action,args]);
+  const ok=result=>({ok:true,result});
+  if(action==='watch_hits')return ok({watch});
+  if(action==='disassemble')return ok({address:'0x1000',rows});
+  if(action==='plan')return ok({address:'0x1000',planId:'plan-'+args.kind,removed:rows,size:8,used:7,padding:1,
+      resume:'0x1008',hex:'C743102A00000090',rows:[{address:'0x1000',text:'mov dword ptr [rbx+0x10], 42'}]});
+  if(action==='live_apply'||action==='cave_apply')edits=[{address:'0x1000',kind:action==='cave_apply'?'cave':'edit',before:'48894310488B4B14',after:'C743102A00000090'}];
+  if(action==='live_undo')edits=[];
+  return ok({live:{edits}});
+ }}});
+ const text=()=>shell.text(shell.tree);
+ const click=async label=>{const btn=shell.button(label);assert(btn,label+' in '+text().slice(-680));assert(!btn.props.disabled,label);await btn.props.onClick();await shell.settle();};
+ const last=key=>calls.filter(([name])=>name===key).at(-1)?.[1];
+ shell.mount(shell.element(shell.components.PcDebug,{onNav:()=>{}}));await shell.settle();
+ shell.nodes().find(n=>n.props.className?.startsWith('rp-unified-result-row')).props.onSecondaryButton();await shell.settle();
+ assert(shell.button('Code Cave'));
+ await click('Opcode hex');
+ shell.nodes().find(n=>n.props.placeholder==='90').props.onChange({target:{value:'C743102A000000'}});await shell.settle();
+ await click('Preview code');
+ assert.equal(last('plan').count,0);
+ assert(text().includes('7 replacement bytes + 1 NOP'));
+ assert(!last('live_apply'));
+ await click('Cancel preview');assert(!shell.button('Apply patch'));await click('+ 1 row');
+ await click('Preview code');assert.equal(last('plan').count,2);
+ await click('Apply patch');assert.equal(last('live_apply').planId,'plan-hex');
+ await click('Undo patch');
+ await click('Code Cave');
+ assert(text().includes('RBX = 0x4567'));
+ await click('Preview code cave');
+ assert(text().includes('Always runs · '+rows[1].text));
+ assert(!last('cave_apply'));
+ await click('Everyone else');assert(!shell.button('Apply code cave'));
+ await click('Preview code cave');await click('Apply code cave');
+ assert.equal(last('cave_apply').when,'other');
+ assert.equal(last('cave_apply').planId,'plan-cave');
+ await click('Undo patch');
+ await click('x86-32');
+ assert.equal(last('disassemble').bits,32);
+ assert(!shell.button('Code Cave'));
+ console.log('PASS native Auto fit, manual range, hit suggestion, cave review and undo');
+})().catch(e=>{ console.error(e); process.exitCode=1; });

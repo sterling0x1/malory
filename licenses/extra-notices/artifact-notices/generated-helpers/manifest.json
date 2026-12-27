@@ -1,0 +1,23 @@
+[
+  {
+    "package": "@babel/helpers",
+    "version": "7.23.2",
+    "integrity": "sha512-lzchcp8SjTSVe/fPmLwtWVBFC7+Tbn8LGHDVfDp9JGxpAY5opSaEFgt8UQvrnECWOTdji2mOWMz1rOhkHscmGQ==",
+    "notice": "@babel-helpers-7.23.2-LICENSE",
+    "source": "lockfile candidates; generated code not independently matched"
+  },
+  {
+    "package": "@babel/helpers",
+    "version": "7.24.5",
+    "integrity": "sha512-CiQmBMMpMQHwM5m01YnrM6imUG1ebgYJ+fAIW4FZe6m4qHTPaRHti+R8cggAwkdz4oXhtO4/K9JWlh+8hIfR2Q==",
+    "notice": "@babel-helpers-7.24.5-LICENSE",
+    "source": "lockfile candidates; generated code not independently matched"
+  },
+  {
+    "package": "esbuild",
+    "version": "0.25.12",
+    "integrity": "sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==",
+    "notice": "esbuild-0.25.12-LICENSE",
+    "source": "Malory ui/package.json pinned 0.25.12; generated code not independently matched"
+  }
+]

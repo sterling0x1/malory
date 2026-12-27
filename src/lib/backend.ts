@@ -10,6 +10,7 @@ const SetRenderResultsThreshold = callable<[value: number], void>('set_render_re
 const Clear = callable<[], void>('clear')
 const ResetScan = callable<[], void>('reset_scan')
 const GetGameProcesses = callable<[appid: number], Process[] | null>('get_game_processes')
+const GetRunningExecutables = callable<[appid: number], Process[] | null>('get_running_executables')
 const SelectGameProcess = callable<[appid: number, pid: number], Process | null>('select_game_process')
 const AutoSelectGameProcess = callable<[appid: number], Process | null>('auto_select_game_process')
 const FirstScan = callable<
@@ -29,6 +30,7 @@ export default {
   Clear,
   ResetScan,
   GetGameProcesses,
+  GetRunningExecutables,
   SelectGameProcess,
   AutoSelectGameProcess,
   FirstScan,

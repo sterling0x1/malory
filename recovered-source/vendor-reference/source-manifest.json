@@ -1,0 +1,43 @@
+[
+  {
+    "repo": "SteamDeckHomebrew/loader-api",
+    "commit": "d1b7f16070777a0ada939cbacd3606eeba0574f5",
+    "source_url": "https://codeload.github.com/SteamDeckHomebrew/loader-api/zip/d1b7f16070777a0ada939cbacd3606eeba0574f5",
+    "sha256": "907bacd05eb4beef031fe82c83166e512493c780472aab09922fc73b01e0321e",
+    "file": "source/SteamDeckHomebrew-loader-api-d1b7f16070777a0ada939cbacd3606eeba0574f5.zip",
+    "license_paths": [
+      "loader-api-d1b7f16070777a0ada939cbacd3606eeba0574f5/LICENSE"
+    ]
+  },
+  {
+    "repo": "SteamDeckHomebrew/decky-frontend-lib",
+    "commit": "f8fda380f1e23bd85bd2fdd5e58267c3b1081399",
+    "source_url": "https://codeload.github.com/SteamDeckHomebrew/decky-frontend-lib/zip/f8fda380f1e23bd85bd2fdd5e58267c3b1081399",
+    "sha256": "69261e43900da7175e5941af728128a3e7d1c8e1d39c0c074b68cc93fc6e92a1",
+    "file": "source/SteamDeckHomebrew-decky-frontend-lib-f8fda380f1e23bd85bd2fdd5e58267c3b1081399.zip",
+    "license_paths": [
+      "decky-frontend-lib-f8fda380f1e23bd85bd2fdd5e58267c3b1081399/LICENSE"
+    ]
+  },
+  {
+    "repo": "zpao/qrcode.react",
+    "commit": "f91d2bdcc39def6c5c77178743a44f935a740992",
+    "source_url": "https://codeload.github.com/zpao/qrcode.react/zip/f91d2bdcc39def6c5c77178743a44f935a740992",
+    "sha256": "e3518ad053ac43975f6f6cff92a6eba9de44162d8b712ad1c534b1e5355ad198",
+    "file": "source/zpao-qrcode.react-f91d2bdcc39def6c5c77178743a44f935a740992.zip",
+    "license_paths": [
+      "qrcode.react-f91d2bdcc39def6c5c77178743a44f935a740992/LICENSE",
+      "qrcode.react-f91d2bdcc39def6c5c77178743a44f935a740992/src/third-party/qrcodegen/LICENSE"
+    ]
+  },
+  {
+    "repo": "react-icons/react-icons",
+    "commit": "7bf8bdd2501871a73b7f85fe853d751f5c0f2fb3",
+    "source_url": "https://codeload.github.com/react-icons/react-icons/zip/7bf8bdd2501871a73b7f85fe853d751f5c0f2fb3",
+    "sha256": "0dddf83cf03862eec2171b6d2c9283ec7a946d5a62d33693360fc0289f72f2e6",
+    "file": "source/react-icons-react-icons-7bf8bdd2501871a73b7f85fe853d751f5c0f2fb3.zip",
+    "license_paths": [
+      "react-icons-7bf8bdd2501871a73b7f85fe853d751f5c0f2fb3/LICENSE"
+    ]
+  }
+]

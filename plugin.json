@@ -1,11 +1,18 @@
 {
-  "name": "Reroll",
-  "author": "Kayon",
-  "flags": ["root"],
+  "name": "Malory",
+  "author": "Kayon + Malory experimental extensions",
+  "flags": [
+    "root"
+  ],
   "api_version": 1,
   "publish": {
-    "tags": ["tools", "utility", "developer", "memory"],
-    "description": "A high-performance memory scanning plugin for the Steam Deck. [WARNING: Strictly for offline/single-player use only. Use at your own risk.]",
-    "image": "https://raw.githubusercontent.com/kayon/decky-reroll/refs/heads/main/image/readme/ScreenShot.png"
+    "tags": [
+      "tools",
+      "utility",
+      "developer",
+      "memory"
+    ],
+    "description": "Malory v0.9.6 no-Unity source prerelease. Experimental offline game diagnostics and developer tooling.",
+    "image": "https://raw.githubusercontent.com/sterling0x1/malory/refs/heads/prerelease/malory-v0.9.6/assets/malory-icon.png"
   }
 }

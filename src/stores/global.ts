@@ -82,6 +82,7 @@ export const $globalState = {
         }
       : undefined
     if (globalState.game?.gameid !== nextGame?.gameid) {
+      const hadPreviousGame = Boolean(globalState.game)
       $globalState.resetScan(true)
 
       globalState.game = nextGame
@@ -89,7 +90,7 @@ export const $globalState = {
       if (globalState.route === InternalRouting.ProcessDetails) {
         globalState.route = InternalRouting.Main
       }
-      Backend.Clear().then()
+      if (hadPreviousGame) Backend.Clear().then()
     }
   },
 

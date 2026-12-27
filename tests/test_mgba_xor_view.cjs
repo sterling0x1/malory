@@ -1,0 +1,44 @@
+// Validate real compiled view: exact -> unknown -> universal XOR with selected bit width.
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const dist=require('./ui_source.cjs')();
+const begin=dist.indexOf('// mGBA emulator adapter:');
+const end=dist.indexOf('// One native trigger event',begin);
+assert(begin>0&&end>begin);
+let state=[],cursor=0,calls=[];
+const el=(type,props,...children)=>typeof type==='function'?type({...props,children:children.flat()}):({type,props:props||{},children:children.flat().filter(x=>x!==false&&x!=null)});
+const ctx={SP_REACT:{createElement:el,Fragment:'Fragment',useState(init){const i=cursor++;if(state[i]===undefined)state[i]=init;return[state[i],n=>{state[i]=typeof n==='function'?n(state[i]):n}]},useEffect(){}},
+ callable:name=>async(action,args)=>{calls.push({action,args});
+ if(action==='status')return{ok:true,result:{game:'Pokemon Expansion',round:0}};
+ if(action==='processes')return{ok:true,result:{processes:[]}};
+ if(action==='first')return{ok:true,result:{count:0,page:1,pages:1,rows:[],round:1,bits:args.bits,mode:'xor',awaiting:true,hint:'Change value'}};
+ if(action==='next')return{ok:true,result:{count:1,page:1,pages:1,rows:[{address:'0x02005000',value:Number(args.value)}],round:2,bits:args.bits,mode:'xor'}};
+ if(action==='edit')return{ok:true,result:{address:args.address,value:Number(args.value),verified:true}};
+ if(action==='page')return{ok:true,result:{count:1,page:1,pages:1,rows:[{address:'0x02005000',value:25}],round:2,bits:args.bits,mode:'xor'}};
+ return{ok:true,result:{count:0,rows:[],page:1,pages:1}};
+ },DialogButton:'DialogButton',Focusable:'Focusable',PanelSectionRow:'PanelSectionRow',DigitRoller:'DigitRoller',ValueTypes:{Int8:1,Int16:2,Int32:3}};
+vm.runInNewContext(dist.slice(begin,end)+'\nthis.renderRPMgba=RPMgbaView;',ctx);
+const find=(n,k)=>!n||typeof n!=='object'?[]:[...(n.type===k?[n]:[]),...(n.children||[]).flatMap(x=>find(x,k))];
+const render=()=>{cursor=0;return ctx.renderRPMgba()};
+const button=(s)=>{const n=find(render(),'DialogButton').find(x=>x.children.some(t=>typeof t==='string'&&t.includes(s)));assert(n,'Missing button: '+s);return n};
+const flush=()=>new Promise(r=>setImmediate(r));
+(async()=>{
+ button('First: Exact').props.onClick();button('First: Unknown').props.onClick();
+ assert(button('First: XOR'));
+ assert(button('16-bit'));
+ let rollers=find(render(),'DigitRoller');assert.equal(rollers[0].props.type,2,'16bit DigitRoller retained');
+ rollers[0].props.onChange('30');
+ button('First scan').props.onClick();await flush();
+ assert(calls.some(c=>c.action==='first'&&c.args.bits===16&&c.args.mode==='xor'&&c.args.value==='30'),'16-bit XOR first scan');
+ rollers=find(render(),'DigitRoller');rollers[0].props.onChange('28');
+ button('Next scan').props.onClick();await flush();
+ assert(calls.some(c=>c.action==='next'&&c.args.bits===16&&c.args.mode==='xor'&&c.args.value==='28'),'16-bit XOR refine');
+ const row=find(render(),'Focusable').find(x=>x.props.className==='rp-mgba-result');assert(row,'missing compact result row');row.props.onOKButton();
+ assert(button('Write & verify'));
+ button('Write & verify').props.onClick();await flush();
+ assert(calls.some(c=>c.action==='edit'&&c.args.bits===16&&c.args.address==='0x02005000'),'16-bit XOR edit verified');
+ button('Reset').props.onClick();await flush();
+ button('16-bit').props.onClick();assert(button('32-bit'),'32-bit option available');
+ button('32-bit').props.onClick();assert(button('8-bit'),'8-bit option available');
+ assert.equal(find(render(),'DigitRoller')[0].props.type,1,'8-bit DigitRoller');
+ console.log('PASS: universal XOR 8/16/32 modes, DigitRoller, two scans, edit');
+})().catch(e=>{console.error(e);process.exitCode=1});

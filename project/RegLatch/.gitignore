@@ -1,0 +1,8 @@
+# Compiler outputs and local runs
+/reglatch
+/dist/
+*.test
+*.out
+*.prof
+coverage.txt
+.DS_Store

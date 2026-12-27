@@ -1,58 +1,21 @@
-lib-cov
-*.seed
-*.log
-*.csv
-*.dat
-*.out
-*.pid
-*.gz
-*.swp
-
-pids
-logs
-results
-tmp
-
-# Coverage reports
-coverage
-
-# API keys and secrets
-.env
-
-# Dependency directory
-node_modules
-bower_components
-.pnpm-store
-
-# Editors
-.idea
-*.iml
-
-# OS metadata
-.DS_Store
-Thumbs.db
-
-# Ignore built ts files
-dist/
-
+# Generated files: keep original fixture generators, not generated ROMs or saves, in VCS.
+node_modules/
 __pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.env
+.env.*
+tests/fixtures/gba/rrp_test.gba
+tests/fixtures/gba/rrp_test.sav
+tests/fixtures/nds/rrp_test*.nds
+PUBLIC-RELEASE-READY.json
 
-/.yalc
-yalc.lock
-
-.vscode/settings.json
-
-# Ignore output folder
-
-backend/out
-
-# Make sure to ignore any instance of the loader's decky_plugin.py
-decky_plugin.py
-
-# Ignore decky CLI for building plugins
-out
-out/*
-cli/
-cli/*
-cli/decky
-/out/
+# The prerelease keeps complete source, not generated installer outputs.
+/dist/
+/bin/*
+!/bin/memscan.h
+/vendor/capstone/lib/libcapstone.so
+/vendor/keystone/libkeystone.so
+/releases/
+*.whl

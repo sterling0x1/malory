@@ -32,6 +32,7 @@ function SwitchButtons<T>(props: SwitchButtonProps<T>): JSX.Element {
 
   return (
     <Focusable
+      flow-children={props.vertical ? "column" : "row"}
       style={containerStyle}
       navEntryPreferPosition={
         props.vertical

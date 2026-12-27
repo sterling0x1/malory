@@ -17,6 +17,7 @@ interface AddressListProps {
   setPage: (page:number) => boolean
   onSelectItem: (index: number) => void
   onRefresh: () => void
+  onActions?: (index: number, item: Readonly<string[]>) => void
   previewView: string
   isFullscreen?: boolean
 }
@@ -29,6 +30,7 @@ const AddressItem = memo(
     onFocus,
     onBlur,
     onSelect,
+    onActions,
     previewNumValue,
     isAutoFocus,
   }: {
@@ -38,6 +40,7 @@ const AddressItem = memo(
     onFocus: () => void
     onBlur: () => void
     onSelect: () => void
+    onActions: () => void
     previewNumValue: number
     isAutoFocus: boolean
   }) => {
@@ -52,6 +55,7 @@ const AddressItem = memo(
         onGamepadFocus={onFocus}
         onGamepadBlur={onBlur}
         onOKButton={onSelect}
+        onSecondaryButton={onActions}
         actionDescriptionMap={{
           [GamepadButton.DIR_UP]: Trans('ACTION_MOVE', 'Move'),
           [GamepadButton.DIR_DOWN]: Trans('ACTION_MOVE', 'Move'),
@@ -59,9 +63,13 @@ const AddressItem = memo(
           [GamepadButton.DIR_RIGHT]: Trans('ACTION_NEXT_PAGE', 'Next'),
           // OK = A
           [GamepadButton.OK]: Trans('ACTION_CHANGE_VALUE', 'Change'),
+          [GamepadButton.SECONDARY]: 'Address actions',
         }}
       >
-        <div className={`address-item ${isActive ? 'active' : ''}`}>
+        <div className={`address-item ${isActive ? 'active' : ''}`} style={isActive ? {
+          backgroundColor: 'rgba(66, 155, 207, 0.28)',
+          boxShadow: 'inset 0 0 0 1px rgba(110, 206, 255, 0.9)',
+        } : undefined}>
           <div className="cursor left">
             <RiArrowDropRightLine />
           </div>
@@ -73,17 +81,11 @@ const AddressItem = memo(
           <div className={`value ${itemNumValue !== previewNumValue ? 'difference' : ''}`}>
             {value}
           </div>
+          <span role="button" aria-label="Address actions" title="X · Address actions" onClick={(e)=>{
+            e.stopPropagation(); onActions()
+          }} style={{fontSize:15,padding:'0 2px',cursor:'pointer',color:'#ddd'}}>⋯</span>
         </div>
       </Focusable>
-    )
-  },
-  (prev, next) => {
-    return (
-      prev.index === next.index &&
-      prev.item[0] === next.item[0] &&
-      prev.item[1] === next.item[1] &&
-      prev.isActive === next.isActive &&
-      prev.previewNumValue === next.previewNumValue
     )
   }
 )
@@ -111,8 +113,8 @@ const AddressList = (props: AddressListProps): JSX.Element => {
   }, [data, props.page])
 
   const ActiveIndex = useMemo(() => {
-    if (!Data || activeIndex >= Data.length) {
-      return 0
+    if (!Data || activeIndex < 0 || activeIndex >= Data.length) {
+      return -1
     }
     return activeIndex
   }, [Data, activeIndex])
@@ -133,16 +135,14 @@ const AddressList = (props: AddressListProps): JSX.Element => {
 
   const handleDirection = (event: CustomEvent<GamepadEventDetail>) => {
     const button = event.detail.button
-    if (button === GamepadButton.DIR_LEFT) {
-      if (props.setPage(props.page - 1)) {
+    if (button === GamepadButton.DIR_LEFT || button === GamepadButton.DIR_RIGHT) {
+      const candidate = props.page + (button === GamepadButton.DIR_RIGHT ? 1 : -1)
+      if (candidate < 1 || candidate > props.maxPage) return false
+      if (props.setPage(candidate)) {
         PlaySound(ActionSoundEffects.DigitRollerTyping)
+        return true
       }
-      return
-    } else if (button === GamepadButton.DIR_RIGHT) {
-      if (props.setPage(props.page + 1)) {
-        PlaySound(ActionSoundEffects.DigitRollerTyping)
-      }
-      return
+      return false
     }
     if (button === GamepadButton.DIR_UP) {
       if (ActiveIndex > 0) {
@@ -172,8 +172,8 @@ const AddressList = (props: AddressListProps): JSX.Element => {
           <SharedDpad up={true} down={true}>
             <div>{Trans('ACTION_MOVE', 'Move')}</div>
           </SharedDpad>
-          <SharedButtons a={true}>
-            <div>{Trans('ACTION_CHANGE_VALUE', 'Change')}</div>
+          <SharedButtons a={true} x={true}>
+            <div>A: Change · X: Actions</div>
           </SharedButtons>
         </div>
       </div>
@@ -183,6 +183,7 @@ const AddressList = (props: AddressListProps): JSX.Element => {
   return (
     <Focusable
       noFocusRing
+      flow-children="column"
       onGamepadDirection={handleDirection}
       onGamepadFocus={() => {
         setIsHover(true)
@@ -255,9 +256,11 @@ const AddressList = (props: AddressListProps): JSX.Element => {
                 align-items: center;
                 gap: 4px;
                 background-color: rgba(255, 255, 255, 0);
+                border-radius: 3px;
                 position: relative;
                 font-size: 12px;
                 font-family: monospace;
+                transition: background-color .14s ease, box-shadow .14s ease;
                 
                 > .cursor {
                   display: flex;
@@ -311,12 +314,23 @@ const AddressList = (props: AddressListProps): JSX.Element => {
                 }
                 
                 &.active {
+                  background-color: rgba(107, 204, 98, 0.16);
+                  box-shadow: inset 0 0 0 1px rgba(107, 204, 98, 0.5);
+
                   > .serial {
                     color: #23262e;
                     background-color: white;
                   }
                   > .address {
                     color: white;
+                    font-weight: 600;
+                  }
+                  > .value {
+                    color: #c9f5c1;
+                    font-weight: 600;
+                  }
+                  > .value.difference {
+                    color: #ffd08a;
                   }
                   > .cursor {
                     opacity: 1;
@@ -332,6 +346,18 @@ const AddressList = (props: AddressListProps): JSX.Element => {
             }
           }
         }
+
+        /* Native Steam focus can be represented by .gpfocus rather than browser :focus. */
+        .address-list .address-item-wrap.gpfocus > .address-item,
+        .address-list .address-item-wrap:focus-within > .address-item {
+          background-color: rgba(66, 155, 207, 0.28);
+          box-shadow: inset 0 0 0 1px rgba(110, 206, 255, 0.9);
+        }
+        .address-list .address-item-wrap.gpfocus > .address-item > .serial,
+        .address-list .address-item-wrap:focus-within > .address-item > .serial {
+          color: #23262e;
+          background-color: white;
+        }
       `}</style>
       <div className={`address-list ${props.data.length > 0 ? 'focused' : ''}`}>
         {props.isFullscreen && renderGuide()}
@@ -346,8 +372,9 @@ const AddressList = (props: AddressListProps): JSX.Element => {
                 isActive={ActiveIndex === index}
                 previewNumValue={previewNumValue}
                 onFocus={() => setActiveIndex(index)}
-                onBlur={() => setActiveIndex(-1)}
+                onBlur={() => setActiveIndex(current => current === index ? -1 : current)}
                 onSelect={() => props.onSelectItem(absoluteIndex)}
+                onActions={() => props.onActions?.(absoluteIndex, item)}
                 isAutoFocus={isHover && index === ActiveIndex}
               />
             )

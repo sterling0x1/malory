@@ -1,19 +1,39 @@
-import React, { JSX } from 'react'
+import React, { JSX, useEffect, useRef, useState } from 'react'
 import { DialogButton, PanelSectionRow } from '@decky/ui'
 import Trans from '@/lib/i18n'
 import DigitRoller from '@/components/DigitRoller'
 import { ActionSoundEffects, IsValueValid, PlaySound } from '@/lib/utils'
 import AddressList from '@/components/AddressList'
+import type {AddressContext} from '@/components/AddressActions'
+import type {GamepadEventDetail} from '@decky/ui/src/components/FooterLegend'
 import { useSnapshot } from 'valtio'
 import { $globalState, globalState } from '@/stores/global'
 
 interface ScanResultsProps {
   onChangeValues: (value: string, ...indexes: number[]) => void
   onRefreshValues: () => void
+  onOpenAddressActions?: (context:AddressContext)=>void
+  onNavigationButton?: (event:CustomEvent<GamepadEventDetail>)=>void
 }
 
 const ScanResults = (props: ScanResultsProps): JSX.Element => {
   const globalStateSnap = useSnapshot(globalState)
+  const [liveEnabled,setLiveEnabled]=useState(true)
+  const refreshRef=useRef(props.onRefreshValues)
+  refreshRef.current=props.onRefreshValues
+  const visibleCount=globalStateSnap.results?.List?.length||0
+  useEffect(()=>{
+    if(!liveEnabled||!visibleCount||globalStateSnap.loading)return
+    let disposed=false,inFlight=false
+    const poll=async()=>{
+      if(disposed||inFlight||globalState.loading||(typeof document!=='undefined'&&document.hidden))return
+      inFlight=true
+      try{await refreshRef.current()}catch(error){console.warn('Live scan preview unavailable',error)}
+      finally{inFlight=false}
+    }
+    const timer=setInterval(()=>void poll(),1500)
+    return()=>{disposed=true;clearInterval(timer)}
+  },[liveEnabled,visibleCount,globalStateSnap.loading,globalStateSnap.game?.appid])
 
   const containerStyle: React.CSSProperties = {
     display: 'flex',
@@ -198,9 +218,17 @@ const ScanResults = (props: ScanResultsProps): JSX.Element => {
         )}
       </div>
 
+      {globalStateSnap.results.List.length>0&&<PanelSectionRow>
+        <DialogButton style={{minHeight:25,height:25,padding:'2px 8px',fontSize:11,width:'100%'}}
+          onClick={()=>setLiveEnabled(enabled=>!enabled)}>
+          Live values: {liveEnabled?'ON':'OFF'} · {liveEnabled?'refresh every ~1.5s':'snapshot only'}
+        </DialogButton>
+      </PanelSectionRow>}
+
       {globalStateSnap.results.List.length > 0 && (
         <PanelSectionRow>
           <DigitRoller
+            onNavigationButton={props.onNavigationButton}
             value={globalStateSnap.changeValue}
             type={globalStateSnap.scanType}
             onChange={onChangeValue}
@@ -225,6 +253,11 @@ const ScanResults = (props: ScanResultsProps): JSX.Element => {
         maxPage={globalStateSnap.results_max_page}
         setPage={$globalState.setResultsCurrentPage}
         onSelectItem={handleChangeItemValue}
+        onActions={(index,item)=>{
+          props.onOpenAddressActions?.({index,address:/^0x/i.test(item[0])?item[0]:`0x${item[0]}`,
+            value:item[1],type:globalStateSnap.scanType,appid:globalStateSnap.game?.appid??0,
+            pid:globalStateSnap.process?.PID??0})
+        }}
         previewView={globalStateSnap.changeValue}
         onRefresh={handleRefreshValues}
         isFullscreen={!globalStateSnap.footerLegendVisible}
